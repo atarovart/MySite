@@ -2224,6 +2224,9 @@
         };
 
         let currentLanguage = 'ru';
+        let currentSection = null;
+        const supportedLanguages = ['ru', 'en', 'sr', 'kk'];
+        const supportedSections = ['services', 'calculator', 'remote', 'coverage', 'faq'];
 
         const staticTranslations = {
             ru: {
@@ -2534,7 +2537,53 @@
             }
         }
 
-        function applyLanguage(lang) {
+        function getRouteState() {
+            const routeParam = new URLSearchParams(window.location.search).get('route');
+            const route = routeParam || (window.location.protocol === 'http:' || window.location.protocol === 'https:' ? window.location.pathname : '');
+            const segments = route.split('/').filter(Boolean);
+            const lang = supportedLanguages.includes(segments[0]) ? segments[0] : 'ru';
+            const section = supportedSections.includes(segments[1]) ? segments[1] : null;
+            const requestedLanguage = new URLSearchParams(window.location.search).get('lang');
+
+            return {
+                lang: supportedLanguages.includes(segments[0])
+                    ? segments[0]
+                    : translations[requestedLanguage] ? requestedLanguage : lang,
+                section: section || window.location.hash.slice(1) || null
+            };
+        }
+
+        function getCleanRoute(lang, section) {
+            return `/${lang}${section ? `/${section}` : ''}`;
+        }
+
+        function updateCleanAddress(lang, section, historyMode = 'replace') {
+            if (window.location.protocol !== 'http:' && window.location.protocol !== 'https:') return;
+
+            const url = getCleanRoute(lang, section);
+            if (historyMode === 'push') {
+                window.history.pushState({ lang, section }, '', url);
+            } else {
+                window.history.replaceState({ lang, section }, '', url);
+            }
+        }
+
+        function scrollToSection(section) {
+            if (!section) return;
+            const target = document.getElementById(section);
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        function navigateToSection(section) {
+            if (!supportedSections.includes(section)) return;
+            currentSection = section;
+            updateCleanAddress(currentLanguage, section, 'push');
+            scrollToSection(section);
+        }
+
+        function applyLanguage(lang, updateUrl = false) {
             const dict = translations[lang];
             if (!dict) return;
 
@@ -2605,6 +2654,10 @@
 
             syncLanguageSelectorUI();
             calculateTotal();
+
+            if (updateUrl) {
+                updateCleanAddress(lang, currentSection, 'replace');
+            }
         }
 
         // Calculator Logic
@@ -2839,10 +2892,23 @@
 
         document.querySelectorAll('.lang-option').forEach(button => {
             button.addEventListener('click', () => {
-                applyLanguage(button.dataset.lang);
+                applyLanguage(button.dataset.lang, true);
                 document.querySelectorAll('.lang-menu').forEach(menu => {
                     menu.classList.remove('is-open');
                     menu.setAttribute('aria-hidden', 'true');
+                });
+
+                document.addEventListener('click', event => {
+                    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+                    const link = event.target instanceof Element ? event.target.closest('a[href^="#"]') : null;
+                    if (!link) return;
+
+                    const section = link.getAttribute('href').slice(1);
+                    if (!supportedSections.includes(section)) return;
+
+                    event.preventDefault();
+                    navigateToSection(section);
                 });
                 document.querySelectorAll('.lang-menu-trigger').forEach(trigger => trigger.setAttribute('aria-expanded', 'false'));
             });
@@ -2884,8 +2950,18 @@
         });
 
         window.addEventListener('DOMContentLoaded', () => {
-            const requestedLanguage = new URLSearchParams(window.location.search).get('lang');
-            applyLanguage(translations[requestedLanguage] ? requestedLanguage : 'ru');
+            const route = getRouteState();
+            currentSection = route.section;
+            applyLanguage(route.lang);
+            updateCleanAddress(route.lang, route.section);
+            scrollToSection(route.section);
+        });
+
+        window.addEventListener('popstate', () => {
+            const route = getRouteState();
+            currentSection = route.section;
+            applyLanguage(route.lang);
+            scrollToSection(route.section);
         });
     
         // Lightweight motion system: no extra runtime library required.
