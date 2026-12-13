@@ -11,6 +11,10 @@ html {
   scroll-behavior: smooth;
 }
 
+html:not(.page-ready) body {
+  opacity: 0;
+}
+
 body {
   background-color: #0b0f19;
   color: #f3f4f6;
@@ -29,6 +33,36 @@ body.page-entering.page-entered {
 
 html.is-page-leaving body {
   opacity: 0;
+}
+
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 420ms;
+  animation-timing-function: cubic-bezier(.2, .75, .25, 1);
+}
+
+::view-transition-old(root) {
+  animation-name: viewFadeOut;
+}
+
+::view-transition-new(root) {
+  animation-name: viewFadeIn;
+}
+
+@keyframes viewFadeOut {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes viewFadeIn {
+  from {
+    opacity: 0;
+  }
 }
 
 .glass-card {

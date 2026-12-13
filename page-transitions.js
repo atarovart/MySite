@@ -8,6 +8,7 @@
 
   const startEntering = () => {
     window.clearTimeout(enteringTimer);
+    document.documentElement.classList.add('page-ready');
     document.body.classList.remove('page-entered');
     document.body.classList.add('page-entering');
     window.requestAnimationFrame(() => {
