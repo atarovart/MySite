@@ -4,13 +4,11 @@
   "version": "1.0.0",
   "scripts": {
     "build:css": "tailwindcss -i ./src/input.css -o ./styles.css --minify",
-    "watch:css": "tailwindcss -i ./src/input.css -o ./styles.css --watch",
-    "deploy:maintenance": "wrangler deploy --config wrangler.toml"
+    "watch:css": "tailwindcss -i ./src/input.css -o ./styles.css --watch"
   },
   "devDependencies": {
     "autoprefixer": "^10.4.20",
     "postcss": "^8.4.49",
-    "tailwindcss": "^3.4.14",
-    "wrangler": "^4.173.1"
+    "tailwindcss": "^3.4.14"
   }
 }

@@ -1,8 +1,0 @@
-name = "site-remont-maintenance"
-main = "maintenance.js"
-compatibility_date = "2026-12-13"
-workers_dev = true
-
-routes = [
-  { pattern = "atarovart.com/*", zone_name = "atarovart.com" }
-]

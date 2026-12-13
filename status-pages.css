@@ -7,7 +7,7 @@
 :root {
     color-scheme: dark;
     --page-bg: #0b0f19;
-    --card-bg: rgba(17, 24, 39, 0.82);
+    --card-bg: rgba(15, 23, 42, 0.78);
     --border: rgba(148, 163, 184, 0.18);
     --text: #f8fafc;
     --muted: #94a3b8;
@@ -21,13 +21,17 @@ body {
     min-height: 100%;
 }
 
+html {
+    background: var(--page-bg);
+}
+
 body {
     min-height: 100vh;
     margin: 0;
     overflow-x: hidden;
     background:
-        radial-gradient(circle at 50% 20%, rgba(34, 211, 238, 0.12), transparent 32rem),
-        radial-gradient(circle at 85% 75%, rgba(59, 130, 246, 0.09), transparent 28rem),
+        radial-gradient(circle at 50% 15%, rgba(34, 211, 238, 0.13), transparent 34rem),
+        radial-gradient(circle at 88% 82%, rgba(59, 130, 246, 0.12), transparent 30rem),
         var(--page-bg);
     color: var(--text);
     font-family: Inter, Arial, sans-serif;
@@ -42,13 +46,43 @@ body::before {
         linear-gradient(90deg, rgba(148, 163, 184, 0.025) 1px, transparent 1px);
     background-size: 48px 48px;
     content: "";
-    mask-image: linear-gradient(to bottom, black, transparent 82%);
+    mask-image: linear-gradient(to bottom, black, transparent 86%);
+    animation: gridDrift 18s linear infinite;
 }
 
 .status-page {
+    position: relative;
     display: grid;
     min-height: 100vh;
+    isolation: isolate;
+    overflow: hidden;
     grid-template-rows: auto 1fr auto;
+}
+
+.status-orb {
+    position: absolute;
+    z-index: -1;
+    width: 18rem;
+    height: 18rem;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(34, 211, 238, 0.16), rgba(59, 130, 246, 0.05) 48%, transparent 72%);
+    filter: blur(12px);
+    pointer-events: none;
+    animation: orbFloat 10s ease-in-out infinite alternate;
+}
+
+.status-orb.one {
+    top: 12%;
+    left: -7rem;
+}
+
+.status-orb.two {
+    right: -8rem;
+    bottom: 4%;
+    width: 15rem;
+    height: 15rem;
+    animation-duration: 13s;
+    animation-direction: alternate-reverse;
 }
 
 .status-header,
@@ -63,6 +97,7 @@ body::before {
     align-items: center;
     justify-content: space-between;
     padding-block: 1.25rem;
+    animation: headerIn 700ms cubic-bezier(.2, .75, .25, 1) both;
 }
 
 .brand {
@@ -80,11 +115,11 @@ body::before {
     width: 2.5rem;
     height: 2.5rem;
     place-items: center;
-    border: 1px solid rgba(34, 211, 238, 0.35);
+    border: 1px solid rgba(34, 211, 238, 0.38);
     border-radius: 0.85rem;
-    background: linear-gradient(145deg, rgba(34, 211, 238, 0.18), rgba(59, 130, 246, 0.12));
+    background: linear-gradient(145deg, rgba(34, 211, 238, 0.2), rgba(59, 130, 246, 0.14));
     color: var(--cyan);
-    box-shadow: 0 0 24px rgba(34, 211, 238, 0.12);
+    box-shadow: 0 0 28px rgba(34, 211, 238, 0.14);
 }
 
 .status-main {
@@ -94,15 +129,60 @@ body::before {
 }
 
 .status-card {
+    position: relative;
     width: min(100%, 38rem);
     padding: clamp(1.75rem, 6vw, 3.5rem);
+    overflow: hidden;
     border: 1px solid var(--border);
     border-radius: 1.75rem;
     background: var(--card-bg);
-    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.38);
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.42);
     text-align: center;
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
+    animation: cardIn 850ms cubic-bezier(.2, .75, .25, 1) 120ms both;
+}
+
+.status-card::before {
+    position: absolute;
+    top: -1px;
+    left: 18%;
+    width: 64%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(34, 211, 238, 0.8), transparent);
+    content: "";
+}
+
+.status-card::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(115deg, transparent 20%, rgba(255, 255, 255, 0.035) 48%, transparent 76%);
+    content: "";
+    transform: translateX(-120%);
+    animation: cardShine 5.5s ease-in-out 1.2s infinite;
+    pointer-events: none;
+}
+
+.status-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+    color: var(--cyan);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.status-eyebrow::before {
+    width: 0.45rem;
+    height: 0.45rem;
+    border-radius: 50%;
+    background: var(--cyan);
+    box-shadow: 0 0 12px rgba(34, 211, 238, 0.75);
+    content: "";
+    animation: statusPulse 2s ease-in-out infinite;
 }
 
 .status-code {
@@ -119,6 +199,7 @@ body::before {
     font-weight: 800;
     letter-spacing: 0.08em;
     box-shadow: 0 0 34px rgba(34, 211, 238, 0.12);
+    animation: codeIn 700ms cubic-bezier(.2, .75, .25, 1) 380ms both;
 }
 
 .status-card h1 {
@@ -161,11 +242,12 @@ body::before {
     text-decoration: none;
     cursor: pointer;
     box-shadow: 0 10px 28px rgba(59, 130, 246, 0.22);
-    transition: transform 180ms ease, box-shadow 180ms ease;
+    transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
 }
 
 .status-button:hover {
     transform: translateY(-2px);
+    filter: brightness(1.08);
     box-shadow: 0 14px 34px rgba(59, 130, 246, 0.32);
 }
 
@@ -174,6 +256,11 @@ body::before {
     background: rgba(15, 23, 42, 0.72);
     color: #cbd5e1;
     box-shadow: none;
+}
+
+.status-button.secondary:hover {
+    border-color: rgba(34, 211, 238, 0.32);
+    background: rgba(30, 41, 59, 0.82);
 }
 
 .status-button:focus-visible,
@@ -187,6 +274,47 @@ body::before {
     color: #64748b;
     font-size: 0.8rem;
     text-align: center;
+    animation: footerIn 700ms ease 500ms both;
+}
+
+@keyframes headerIn {
+    from { opacity: 0; transform: translateY(-12px); }
+    to { opacity: 1; transform: none; }
+}
+
+@keyframes cardIn {
+    from { opacity: 0; transform: translateY(24px) scale(0.97); filter: blur(5px); }
+    to { opacity: 1; transform: none; filter: none; }
+}
+
+@keyframes codeIn {
+    from { opacity: 0; transform: scale(0.82) rotate(-4deg); }
+    to { opacity: 1; transform: none; }
+}
+
+@keyframes footerIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes orbFloat {
+    from { transform: translate3d(-10px, -8px, 0) scale(0.94); }
+    to { transform: translate3d(18px, 20px, 0) scale(1.08); }
+}
+
+@keyframes gridDrift {
+    from { background-position: 0 0; }
+    to { background-position: 48px 48px; }
+}
+
+@keyframes statusPulse {
+    0%, 100% { opacity: 0.65; transform: scale(0.85); }
+    50% { opacity: 1; transform: scale(1.15); }
+}
+
+@keyframes cardShine {
+    0%, 28% { transform: translateX(-120%); }
+    48%, 100% { transform: translateX(120%); }
 }
 
 @media (max-width: 480px) {
@@ -210,7 +338,12 @@ body::before {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .status-button {
-        transition: none;
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
     }
 }
