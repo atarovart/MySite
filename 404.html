@@ -6,6 +6,25 @@
     <meta name="robots" content="noindex, nofollow">
     <title>Страница не найдена — Артур Атаров</title>
     <meta name="description" content="Запрошенная страница не найдена.">
+    <style>
+        html.route-redirecting {
+            visibility: hidden;
+        }
+    </style>
+    <script>
+        const route = window.location.pathname;
+        const cleanRoute = /^\/(ru|en|sr|kk)(\/(services|calculator|remote|coverage|faq))?\/?$/.test(route);
+        const privacyRoute = /^\/privacy-policy\/(ru|en|sr|kk)\/?$/.test(route);
+
+        if (cleanRoute) {
+            document.documentElement.classList.add('route-redirecting');
+            window.location.replace(`/?route=${encodeURIComponent(route)}`);
+        } else if (privacyRoute) {
+            document.documentElement.classList.add('route-redirecting');
+            const language = route.split('/').filter(Boolean)[1];
+            window.location.replace(`/privacy-policy.html?lang=${encodeURIComponent(language)}`);
+        }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -35,17 +54,5 @@
         <footer class="status-footer">Артур Атаров · ИТ-услуги</footer>
     </div>
 
-    <script>
-        const route = window.location.pathname;
-        const cleanRoute = /^\/(ru|en|sr|kk)(\/(services|calculator|remote|coverage|faq))?\/?$/.test(route);
-        const privacyRoute = /^\/privacy-policy\/(ru|en|sr|kk)\/?$/.test(route);
-
-        if (cleanRoute) {
-            window.location.replace(`/?route=${encodeURIComponent(route)}`);
-        } else if (privacyRoute) {
-            const language = route.split('/').filter(Boolean)[1];
-            window.location.replace(`/privacy-policy.html?lang=${encodeURIComponent(language)}`);
-        }
-    </script>
 </body>
 </html>
