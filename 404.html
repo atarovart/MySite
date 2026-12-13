@@ -1,17 +1,51 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Переход на сайт</title>
+    <meta name="robots" content="noindex, nofollow">
+    <title>Страница не найдена — Артур Атаров</title>
+    <meta name="description" content="Запрошенная страница не найдена.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="status-pages.css">
 </head>
 <body>
+    <div class="status-page">
+        <header class="status-header">
+            <a class="brand" href="/ru" aria-label="На главную страницу">
+                <span class="brand-mark" aria-hidden="true">А</span>
+                <span>Артур Атаров</span>
+            </a>
+        </header>
+
+        <main class="status-main">
+            <section class="status-card" aria-labelledby="status-title">
+                <div class="status-code" aria-hidden="true">404</div>
+                <h1 id="status-title">Страница не найдена</h1>
+                <p>Адрес мог быть изменен или введен с ошибкой. Вернитесь на главную страницу или проверьте ссылку.</p>
+                <div class="status-actions">
+                    <a class="status-button" href="/ru">На главную</a>
+                    <button class="status-button secondary" type="button" onclick="history.back()">Назад</button>
+                </div>
+            </section>
+        </main>
+
+        <footer class="status-footer">Артур Атаров · ИТ-услуги</footer>
+    </div>
+
     <script>
         const route = window.location.pathname;
-        const target = route.startsWith('/privacy-policy/')
-            ? `/privacy-policy.html?route=${encodeURIComponent(route)}`
-            : `/index.html?route=${encodeURIComponent(route)}`;
-        window.location.replace(target);
+        const cleanRoute = /^\/(ru|en|sr|kk)(\/(services|calculator|remote|coverage|faq))?\/?$/.test(route);
+        const privacyRoute = /^\/privacy-policy\/(ru|en|sr|kk)\/?$/.test(route);
+
+        if (cleanRoute) {
+            window.location.replace(`/?route=${encodeURIComponent(route)}`);
+        } else if (privacyRoute) {
+            const language = route.split('/').filter(Boolean)[1];
+            window.location.replace(`/privacy-policy.html?lang=${encodeURIComponent(language)}`);
+        }
     </script>
 </body>
 </html>

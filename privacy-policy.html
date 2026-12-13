@@ -151,7 +151,7 @@
 <body>
     <header class="policy-header">
         <div class="policy-header-inner">
-            <a class="policy-back policy-home-link" href="index.html?lang=ru" data-policy-key="back">← Вернуться на сайт</a>
+            <a class="policy-back policy-home-link" href="/ru" data-policy-key="back">← Вернуться на сайт</a>
             <nav class="policy-language" aria-label="Язык">
                 <button type="button" data-policy-lang="ru" aria-pressed="true">Русский</button>
                 <button type="button" data-policy-lang="en" aria-pressed="false">English</button>
@@ -211,7 +211,7 @@
     </main>
 
     <footer class="policy-footer">
-        © 2026 Артур Атаров · <a href="index.html?lang=ru" class="policy-back policy-home-link" data-policy-key="home">Главная страница</a>
+        © 2026 Артур Атаров · <a href="/ru" class="policy-back policy-home-link" data-policy-key="home">Главная страница</a>
     </footer>
 
     <script>
@@ -389,7 +389,7 @@
                 button.setAttribute('aria-pressed', String(button.dataset.policyLang === lang));
             });
             document.querySelectorAll('.policy-home-link').forEach(link => {
-                link.href = `index.html?lang=${encodeURIComponent(lang)}`;
+                link.href = `/${encodeURIComponent(lang)}`;
             });
 
             if (updateUrl) {
