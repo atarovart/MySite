@@ -2,13 +2,13 @@
 <html lang="ru" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">    <title>ИТ-поддержка по всему миру: сайты и 1С — Артур Атаров</title>
-    <meta name="description" content="Удаленная ИТ-поддержка по всему миру: создание сайтов для бизнеса, настройка 1С, ЭЦП и касс. Ремонт и сборка ПК с выездом в Абакане.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">    <title>ИТ-услуги в Казахстане и Алматы: сайты, 1С — Артур Атаров</title>
+    <meta name="description" content="Создание сайтов, настройка 1С и удаленная ИТ-поддержка по Казахстану и всему миру. Ремонт и сборка компьютеров с выездом по Алматы и пригороду.">
     <link rel="canonical" href="https://atarovart.com/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Артур Атаров — ИТ-услуги">
-    <meta property="og:title" content="ИТ-поддержка по всему миру: сайты и 1С — Артур Атаров">
-    <meta property="og:description" content="Удаленная ИТ-поддержка по всему миру: создание сайтов для бизнеса, настройка 1С, ЭЦП и касс. Ремонт и сборка ПК с выездом в Абакане.">
+    <meta property="og:title" content="ИТ-услуги в Казахстане и Алматы: сайты, 1С — Артур Атаров">
+    <meta property="og:description" content="Создание сайтов, настройка 1С и удаленная ИТ-поддержка по Казахстану и всему миру. Ремонт и сборка компьютеров с выездом по Алматы и пригороду.">
     <meta property="og:url" content="https://atarovart.com/">
     <meta property="og:image" content="https://atarovart.com/photo_2026-08-22_09-47-23.jpg">
     <meta property="og:image:alt" content="Артур Атаров, ИТ-специалист">
@@ -26,13 +26,20 @@
       "email": "at.art7100@gmail.com",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Абакан",
-        "addressRegion": "Республика Хакасия",
-        "addressCountry": "RU"
+        "addressLocality": "Алматы",
+        "addressRegion": "Алматы",
+        "addressCountry": "KZ"
       },
       "areaServed": [
-        "Весь мир (удаленная ИТ-поддержка)",
-        "Абакан и пригород (выездное обслуживание)"
+        {
+          "@type": "Country",
+          "name": "Казахстан"
+        },
+        {
+          "@type": "City",
+          "name": "Алматы"
+        },
+        "Весь мир (удаленная ИТ-поддержка)"
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -215,6 +222,43 @@
             filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.55));
         }
 
+        .complex-site-card {
+            border-color: rgba(212, 175, 95, 0.48);
+            background: linear-gradient(145deg, rgba(41, 32, 19, 0.8), rgba(15, 23, 42, 0.92) 58%);
+            box-shadow: inset 0 1px 0 rgba(255, 230, 160, 0.08);
+        }
+
+        .complex-site-icon {
+            color: #f3d58a;
+            border-color: rgba(212, 175, 95, 0.45);
+            background: linear-gradient(145deg, rgba(212, 175, 95, 0.2), rgba(120, 84, 34, 0.12));
+        }
+
+        .complex-site-cta {
+            color: #241a0b;
+            background: linear-gradient(110deg, #f8e6ae, #d4af5f 52%, #b88735);
+            animation: complex-site-cta-glow 2.4s ease-in-out infinite;
+        }
+
+        .complex-site-cta:hover {
+            animation-play-state: paused;
+            box-shadow: 0 0 22px rgba(248, 230, 174, 0.65), 0 0 42px rgba(212, 175, 95, 0.48);
+        }
+
+        @keyframes complex-site-cta-glow {
+            0%, 100% {
+                box-shadow: 0 0 10px rgba(212, 175, 95, 0.28), 0 0 20px rgba(184, 135, 53, 0.16);
+            }
+            50% {
+                box-shadow: 0 0 18px rgba(248, 230, 174, 0.58), 0 0 34px rgba(212, 175, 95, 0.36);
+            }
+        }
+
+        .complex-site-cta:focus-visible {
+            outline: 2px solid #f8e6ae;
+            outline-offset: 3px;
+        }
+
         @keyframes website-brief-glow {
             0%, 100% {
                 box-shadow: 0 0 12px rgba(168, 85, 247, 0.35), 0 0 24px rgba(59, 130, 246, 0.2);
@@ -232,6 +276,7 @@
 
         @media (prefers-reduced-motion: reduce) {
             .website-brief-cta,
+            .complex-site-cta,
             .website-brief-cta-text {
                 animation: none;
             }
@@ -687,6 +732,10 @@
                                 <span>Srpski</span>
                                 <span>SRB</span>
                             </button>
+                            <button type="button" class="lang-btn lang-option flex w-full items-center justify-between rounded-xl px-2.5 py-2 text-left text-xs font-medium text-slate-300 transition-colors hover:bg-slate-800/80" data-lang="kk" aria-label="Қазақша">
+                                <span>Қазақша</span>
+                                <span>KZ</span>
+                            </button>
                         </div>
                     </div>
 
@@ -748,6 +797,10 @@
                         <span>Srpski</span>
                         <span>SRB</span>
                     </button>
+                    <button type="button" class="lang-btn lang-option flex w-full items-center justify-between rounded-xl px-3 py-2.5 text-left text-sm font-medium text-slate-300 transition-colors hover:bg-slate-800/80" data-lang="kk" aria-label="Қазақша">
+                        <span>Қазақша</span>
+                        <span>KZ</span>
+                    </button>
                 </div>
             </div>
             <a href="tel:+79801482357" class="text-center py-2.5 rounded-xl bg-slate-800 text-white font-bold flex items-center justify-center gap-2">
@@ -776,7 +829,7 @@
                     </h1>
 
                     <p class="hero-subtitle text-base sm:text-lg text-slate-300 font-normal leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0" data-i18n="hero.desc">
-                        Разработка сайтов любой сложности, настройка 1С, ЭЦП и касс в любой точке мира. Оперативный ремонт, сборка ПК и обслуживание техники с выездом по Абакану.
+                        Разработка сайтов любой сложности, настройка 1С, ЭЦП и касс в любой точке мира. Оперативный ремонт, сборка ПК и обслуживание техники с выездом по Алматы.
                     </p>
 
                     <!-- Feature Badges -->
@@ -833,26 +886,26 @@
                             <div>
                                 <h3 class="text-xl font-bold text-white">Артур Атаров</h3>
                                 <p class="text-sm text-cyan-400 font-medium" data-i18n="profile.experience">Опыт работы более 8 лет</p>
-                                <p class="text-xs text-slate-400 mt-1"><i class="fa-solid fa-globe text-blue-400 mr-1"></i> <span data-i18n="profile.region">РФ (удаленно) / Абакан (выезд)</span></p>
+                                <p class="text-xs text-slate-400 mt-1"><i class="fa-solid fa-globe text-blue-400 mr-1"></i> <span data-i18n="profile.region">По всему миру (удаленно) / Алматы (выезд)</span></p>
                             </div>
                         </div>
 
                         <div class="space-y-3 pt-4 border-t border-slate-800 text-sm">
                             <div class="profile-row text-slate-300">
                                 <span class="profile-text"><i class="fa-solid fa-check text-cyan-400 shrink-0 mt-0.5"></i><span data-i18n="profile.b2b">B2B сопровождение, 1С и сайты под ключ:</span></span>
-                                <span class="profile-value font-bold text-emerald-400">от 10 000 ₽</span>
+                                <span class="profile-value font-bold text-emerald-400" data-price-rub="10000" data-price-prefix="from">от 10 000 ₽</span>
                             </div>
                             <div class="profile-row text-slate-300">
                                 <span class="profile-text"><i class="fa-solid fa-check text-cyan-400 shrink-0 mt-0.5"></i><span data-i18n="profile.remote">Удаленная помощь по РФ:</span></span>
                                 <span class="profile-value font-bold text-cyan-400" data-i18n="profile.remoteDiscount">Скидка -30%</span>
                             </div>
                             <div class="profile-row text-slate-300">
-                                <span class="profile-text"><i class="fa-solid fa-check text-cyan-400 shrink-0 mt-0.5"></i><span data-i18n="profile.outcall">Выезд (Абакан и пригород):</span></span>
-                                <span class="profile-value font-bold text-slate-200">от 0 ₽</span>
+                                <span class="profile-text"><i class="fa-solid fa-check text-cyan-400 shrink-0 mt-0.5"></i><span data-i18n="profile.outcall">Выезд (Алматы и пригород):</span></span>
+                                <span class="profile-value font-bold text-slate-200" data-price-rub="0" data-price-prefix="from">от 0 ₽</span>
                             </div>
                             <div class="profile-row text-slate-300">
                                 <span class="profile-text"><i class="fa-solid fa-check text-cyan-400 shrink-0 mt-0.5"></i><span data-i18n="profile.diagnostics">Диагностика проблемы:</span></span>
-                                <span class="profile-value font-bold text-emerald-400">0 ₽</span>
+                                <span class="profile-value font-bold text-emerald-400" data-price-rub="0">0 ₽</span>
                             </div>
                         </div>
 
@@ -881,6 +934,32 @@
 
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
 
+                <!-- Complex website development -->
+                <div class="glass-card glass-card-hover complex-site-card p-6 rounded-2xl flex flex-col justify-between border">
+                    <div>
+                        <div class="flex justify-between items-start gap-3 mb-4">
+                            <div class="complex-site-icon w-12 h-12 rounded-xl border flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-gem"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-amber-400/10 text-amber-200 font-bold text-sm border border-amber-300/25" data-price-rub="55000" data-price-prefix="from">от 55 000 ₽</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3" data-static-key="serviceComplex.title">Комплексная разработка сайтов и веб-сервисов</h3>
+                        <ul class="text-slate-300 text-sm space-y-2 mb-6">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-amber-300 mt-1"></i> <span data-static-key="serviceComplex.item1">Многостраничные сайты, корпоративные порталы и каталоги</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-amber-300 mt-1"></i> <span data-static-key="serviceComplex.item2">SaaS-платформы и веб-сервисы с личными кабинетами</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-amber-300 mt-1"></i> <span data-static-key="serviceComplex.item3">Интернет-магазины с оплатой товаров и услуг</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-amber-300 mt-1"></i> <span data-static-key="serviceComplex.item4">Продажа электронных продуктов, онлайн-оплата и интеграции</span></li>
+                        </ul>
+                    </div>
+                    <div class="pt-4 border-t border-amber-200/15 bg-slate-950/40 -mx-6 -mb-6 p-4 rounded-b-2xl">
+                        <p class="text-xs text-amber-100/90 font-semibold"><i class="fa-solid fa-circle-check text-amber-300 mr-1"></i> <span data-static-key="serviceComplex.result">Подберу решение под ваши задачи и бизнес-процессы.</span></p>
+                        <a href="https://forms.gle/jrH32vRts1gUWFe79" target="_blank" rel="noopener noreferrer" class="complex-site-cta mt-4 w-full px-4 py-3 rounded-xl font-bold text-sm hover:scale-[1.01] transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-crown"></i>
+                            <span data-static-key="serviceComplex.cta">Нужен комплексный сайт</span>
+                        </a>
+                    </div>
+                </div>
+
                 <!-- Service 1 (Websites & B2B) -->
                 <div class="glass-card glass-card-hover p-6 rounded-2xl flex flex-col justify-between border-cyan-500/30">
                     <div>
@@ -888,7 +967,7 @@
                             <div class="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 text-xl font-bold shrink-0">
                                 <i class="fa-solid fa-globe"></i>
                             </div>
-                            <span class="service-price-pill price-pill px-3 py-1 rounded-full bg-purple-500/20 text-purple-300 font-bold text-sm border border-purple-500/30 shadow-[0_0_10px_rgba(168,85,247,0.3)]">
+                            <span class="service-price-pill price-pill px-3 py-1 rounded-full bg-purple-500/20 text-purple-300 font-bold text-sm border border-purple-500/30 shadow-[0_0_10px_rgba(168,85,247,0.3)]" data-price-rub="10000" data-price-prefix="from">
                                 от 10 000 ₽
                             </span>
                         </div>
@@ -916,7 +995,7 @@
                             <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 text-xl font-bold shrink-0">
                                 <i class="fa-solid fa-server"></i>
                             </div>
-                            <span class="service-price-pill price-pill px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 font-bold text-sm border border-cyan-500/30">
+                            <span class="service-price-pill price-pill px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 font-bold text-sm border border-cyan-500/30" data-price-rub="2500" data-price-prefix="from">
                                 от 2 500 ₽
                             </span>
                         </div>
@@ -940,7 +1019,7 @@
                             <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 text-xl font-bold shrink-0">
                                 <i class="fa-solid fa-fan"></i>
                             </div>
-                            <span class="service-price-pill price-pill px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 font-bold text-sm border border-cyan-500/30">
+                            <span class="service-price-pill price-pill px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 font-bold text-sm border border-cyan-500/30" data-price-rub="1500" data-price-prefix="from">
                                 от 1 500 ₽
                             </span>
                         </div>
@@ -964,7 +1043,7 @@
                             <div class="w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 text-xl font-bold shrink-0">
                                 <i class="fa-brands fa-windows"></i>
                             </div>
-                            <span class="service-price-pill price-pill px-3 py-1 rounded-full bg-blue-500/20 text-blue-300 font-bold text-sm border border-blue-500/30">
+                            <span class="service-price-pill price-pill px-3 py-1 rounded-full bg-blue-500/20 text-blue-300 font-bold text-sm border border-blue-500/30" data-price-rub="2000" data-price-prefix="from">
                                 от 2 000 ₽
                             </span>
                         </div>
@@ -988,7 +1067,7 @@
                             <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 text-xl font-bold shrink-0">
                                 <i class="fa-solid fa-desktop"></i>
                             </div>
-                            <span class="service-price-pill price-pill px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 font-bold text-sm border border-emerald-500/30">
+                            <span class="service-price-pill price-pill px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 font-bold text-sm border border-emerald-500/30" data-price-rub-min="2000" data-price-rub-max="6000">
                                 2 000 - 6 000 ₽
                             </span>
                         </div>
@@ -1011,7 +1090,7 @@
                             <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 text-xl font-bold shrink-0">
                                 <i class="fa-solid fa-microchip"></i>
                             </div>
-                            <span class="service-price-pill price-pill px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 font-bold text-sm border border-amber-500/30">
+                            <span class="service-price-pill price-pill px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 font-bold text-sm border border-amber-500/30" data-price-rub="1500" data-price-prefix="from">
                                 от 1 500 ₽
                             </span>
                         </div>
@@ -1034,7 +1113,7 @@
                             <div class="w-12 h-12 rounded-xl bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400 text-xl font-bold shrink-0">
                                 <i class="fa-solid fa-database"></i>
                             </div>
-                            <span class="service-price-pill price-pill px-3 py-1 rounded-full bg-rose-500/20 text-rose-300 font-bold text-sm border border-rose-500/30">
+                            <span class="service-price-pill price-pill px-3 py-1 rounded-full bg-rose-500/20 text-rose-300 font-bold text-sm border border-rose-500/30" data-price-rub="1500" data-price-prefix="from" data-price-hour-rub="700">
                                 от 1 500 ₽ / 700 ₽ ч
                             </span>
                         </div>
@@ -1083,7 +1162,7 @@
                                     </div>
                                     <span class="text-sm font-medium text-slate-200" data-static-key="calc.item1">Создание сайта под ключ: лендинг, интернет-магазин, корпоративный сайт</span>
                                 </div>
-                                <span class="calc-price-pill text-sm font-bold text-cyan-400 whitespace-nowrap">от 10 000 ₽</span>
+                                <span class="calc-price-pill text-sm font-bold text-cyan-400 whitespace-nowrap" data-price-rub="10000" data-price-prefix="from">от 10 000 ₽</span>
                             </label>
                         </div>
 
@@ -1097,7 +1176,7 @@
                                     </div>
                                     <span class="text-sm font-medium text-slate-200" data-static-key="calc.item2">Настройка 1С, ЭЦП, кассы, серверов (B2B)</span>
                                 </div>
-                                <span class="calc-price-pill text-sm font-bold text-cyan-400 whitespace-nowrap">2 500 ₽</span>
+                                <span class="calc-price-pill text-sm font-bold text-cyan-400 whitespace-nowrap" data-price-rub="2500">2 500 ₽</span>
                             </label>
                         </div>
 
@@ -1111,7 +1190,7 @@
                                     </div>
                                     <span class="text-sm font-medium text-slate-200" data-static-key="calc.item3">Диагностика и чистка от пыли/вирусов</span>
                                 </div>
-                                <span class="calc-price-pill text-sm font-bold text-cyan-400 whitespace-nowrap">1 500 ₽</span>
+                                <span class="calc-price-pill text-sm font-bold text-cyan-400 whitespace-nowrap" data-price-rub="1500">1 500 ₽</span>
                             </label>
                         </div>
 
@@ -1125,7 +1204,7 @@
                                     </div>
                                     <span class="text-sm font-medium text-slate-200" data-static-key="calc.item4">Переустановка Windows + Драйверы + Офис</span>
                                 </div>
-                                <span class="calc-price-pill text-sm font-bold text-cyan-400 whitespace-nowrap">2 000 ₽</span>
+                                <span class="calc-price-pill text-sm font-bold text-cyan-400 whitespace-nowrap" data-price-rub="2000">2 000 ₽</span>
                             </label>
                         </div>
 
@@ -1139,7 +1218,7 @@
                                     </div>
                                     <span class="text-sm font-medium text-slate-200" data-static-key="calc.item5">Установка нового SSD диска или ОЗУ</span>
                                 </div>
-                                <span class="calc-price-pill text-sm font-bold text-cyan-400 whitespace-nowrap">1 500 ₽</span>
+                                <span class="calc-price-pill text-sm font-bold text-cyan-400 whitespace-nowrap" data-price-rub="1500">1 500 ₽</span>
                             </label>
                         </div>
 
@@ -1153,7 +1232,7 @@
                                     </div>
                                     <span class="text-sm font-medium text-slate-200" data-static-key="calc.item6">Сборка ПК за 1 день (работа)</span>
                                 </div>
-                                <span class="calc-price-pill text-sm font-bold text-cyan-400 whitespace-nowrap">2 000 ₽</span>
+                                <span class="calc-price-pill text-sm font-bold text-cyan-400 whitespace-nowrap" data-price-rub="2000">2 000 ₽</span>
                             </label>
                         </div>
 
@@ -1167,7 +1246,7 @@
                                     </div>
                                     <span class="text-sm font-medium text-slate-200" data-static-key="calc.item7">Восстановление удаленных файлов</span>
                                 </div>
-                                <span class="calc-price-pill text-sm font-bold text-cyan-400 whitespace-nowrap">1 500 ₽</span>
+                                <span class="calc-price-pill text-sm font-bold text-cyan-400 whitespace-nowrap" data-price-rub="1500">1 500 ₽</span>
                             </label>
                         </div>
 
@@ -1197,9 +1276,9 @@
                         <div id="location-select-box">
                             <label class="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2" data-i18n="calculator.locationLabel">Зона выезда к вам:</label>
                             <select id="calc-location" onchange="calculateTotal()" class="w-full bg-slate-950 border border-slate-800 text-slate-200 text-sm rounded-xl p-3 focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 outline-none">
-                                <option value="0" data-i18n="calculator.location1">Красный Абакан / МПС — Бесплатно (0 ₽)</option>
-                                <option value="500" data-i18n="calculator.location2">По г. Абакану (+500 ₽)</option>
-                                <option value="1000" data-i18n="calculator.location3">До 10 км от Абакана (+1 000 ₽)</option>
+                                <option value="0" data-i18n="calculator.location1">Алматы — Бесплатно</option>
+                                <option value="1000" data-i18n="calculator.location2">По г. Алматы (+1 000 ₽)</option>
+                                <option value="2500" data-i18n="calculator.location3">До 10 км за городом (+2 500 ₽)</option>
                             </select>
                         </div>
 
@@ -1319,8 +1398,8 @@
                 <span class="px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 font-semibold text-xs border border-cyan-500/30" data-i18n="coverage.badge">
                     География физических услуг
                 </span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3" data-i18n="coverage.title">Физический ремонт (Абакан и пригород)</h2>
-                <p class="text-slate-400 mt-2" data-i18n="coverage.subtitle">Выезд мастера для сборки и аппаратного ремонта техники (Удаленная настройка — по всей РФ)</p>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3" data-i18n="coverage.title">Физический ремонт (Алматы и пригород)</h2>
+                <p class="text-slate-400 mt-2" data-i18n="coverage.subtitle">Выезд мастера для сборки и аппаратного ремонта техники (удаленная настройка — по всему Казахстану)</p>
             </div>
 
             <div class="grid md:grid-cols-3 gap-6">
@@ -1330,10 +1409,10 @@
                     <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl mb-4 font-bold">
                         <i class="fa-solid fa-location-dot"></i>
                     </div>
-                    <span class="text-xs uppercase font-bold text-emerald-400" data-i18n="coverage.zone1Label">Бесплатный выезд</span>
-                    <h3 class="text-xl font-bold text-white mt-1 mb-2" data-i18n="coverage.zone1Title">Красный Абакан и МПС</h3>
-                    <p class="text-slate-300 text-sm mb-4" data-i18n="coverage.zone1Text">Выезд мастера и полная диагностика осуществляются бесплатно.</p>
-                    <span class="text-2xl font-extrabold text-emerald-400">0 ₽</span>
+                    <span class="text-xs uppercase font-bold text-emerald-400" data-i18n="coverage.zone1Label">Бесплатная диагностика</span>
+                    <h3 class="text-xl font-bold text-white mt-1 mb-2" data-i18n="coverage.zone1Title">Онлайн или по телефону</h3>
+                    <p class="text-slate-300 text-sm mb-4" data-i18n="coverage.zone1Text">Первичная консультация и диагностика по телефону бесплатны.</p>
+                    <span class="text-2xl font-extrabold text-emerald-400" data-price-rub="0">0 ₽</span>
                 </div>
 
                 <!-- Zone 2 -->
@@ -1342,9 +1421,9 @@
                         <i class="fa-solid fa-city"></i>
                     </div>
                     <span class="text-xs uppercase font-bold text-cyan-400" data-i18n="coverage.zone2Label">По городу</span>
-                    <h3 class="text-xl font-bold text-white mt-1 mb-2" data-i18n="coverage.zone2Title">Весь г. Абакан</h3>
+                    <h3 class="text-xl font-bold text-white mt-1 mb-2" data-i18n="coverage.zone2Title">Весь г. Алматы</h3>
                     <p class="text-slate-300 text-sm mb-4" data-i18n="coverage.zone2Text">Быстрый выезд в любой район города в течение 30-50 минут.</p>
-                    <span class="text-2xl font-extrabold text-white">500 ₽</span>
+                    <span class="text-2xl font-extrabold text-white" data-price-rub="1000">1 000 ₽</span>
                 </div>
 
                 <!-- Zone 3 -->
@@ -1353,9 +1432,9 @@
                         <i class="fa-solid fa-car"></i>
                     </div>
                     <span class="text-xs uppercase font-bold text-blue-400" data-i18n="coverage.zone3Label">Пригород</span>
-                    <h3 class="text-xl font-bold text-white mt-1 mb-2" data-i18n="coverage.zone3Title">До 10 км от Абакана</h3>
+                    <h3 class="text-xl font-bold text-white mt-1 mb-2" data-i18n="coverage.zone3Title">До 10 км за городом</h3>
                     <p class="text-slate-300 text-sm mb-4" data-i18n="coverage.zone3Text">Выезд в близлежащие поселки и дачные массивы по договоренности.</p>
-                    <span class="text-2xl font-extrabold text-white">1 000 ₽</span>
+                    <span class="text-2xl font-extrabold text-white" data-price-rub="2500">2 500 ₽</span>
                 </div>
 
             </div>
@@ -1405,7 +1484,7 @@
                         <i class="fa-solid fa-chevron-down text-slate-400 text-sm transition-transform duration-300"></i>
                     </button>
                     <div class="faq-answer hidden p-5 text-slate-300 text-sm border-t border-slate-800/60 bg-slate-950/40 leading-relaxed" data-i18n="faq.a3">
-                        Комплектующие приобретаются за ваш счет. Я подскажу, где самые выгодные цены и качественные детали в Абакане. Также вы можете заказать услугу «Сборка ПК под ключ» (6 000 руб.), и я полностью возьму закупку, сборку и доставку на себя.
+                        Комплектующие приобретаются за ваш счет. Я подскажу, где самые выгодные цены и качественные детали в Алматы. Также вы можете заказать услугу «Сборка ПК под ключ» (6 000 руб.), и я полностью возьму закупку, сборку и доставку на себя.
                     </div>
                 </div>
 
@@ -1466,7 +1545,7 @@
                             </div>
                             <div>
                                 <span class="text-xs text-slate-400 block" data-i18n="contact.regionLabel">Регион работы</span>
-                                <span class="text-sm font-bold text-white" data-i18n="contact.regionText">Вся Россия (удаленно) / Абакан (выезд)</span>
+                                <span class="text-sm font-bold text-white" data-i18n="contact.regionText">Весь мир (удаленно) / Алматы (выезд)</span>
                             </div>
                         </div>
                     </div>
@@ -1574,8 +1653,8 @@
     <script>
         const translations = {
             ru: {
-                title: 'ИТ-поддержка по всему миру: сайты и 1С — Артур Атаров',
-                metaDescription: 'Удаленная ИТ-поддержка по всему миру: создание сайтов для бизнеса, настройка 1С, ЭЦП и касс. Ремонт и сборка ПК с выездом в Абакане.',
+                title: 'ИТ-услуги в Казахстане и Алматы: сайты, 1С — Артур Атаров',
+                metaDescription: 'Создание сайтов, настройка 1С и удаленная ИТ-поддержка по Казахстану и всему миру. Ремонт и сборка компьютеров с выездом по Алматы и пригороду.',
                 'nav.services': 'Услуги',
                 'nav.calculator': 'Калькулятор',
                 'nav.remote': 'Удаленно',
@@ -1592,8 +1671,8 @@
                 'hero.badge': 'Надежный ИТ-партнер для вашего бизнеса',
                 'hero.title': 'Создание сайтов, настройка 1С и',
                 'hero.titleAccent': 'удаленная поддержка',
-                'hero.titleTail': 'по всему миру',
-                'hero.desc': 'Разработка сайтов любой сложности, настройка 1С, ЭЦП и касс в любой точке мира. Оперативный ремонт, сборка ПК и обслуживание техники с выездом по Абакану.',
+                'hero.titleTail': 'по Казахстану и всему миру',
+                'hero.desc': 'Разработка сайтов любой сложности, настройка 1С и удаленная ИТ-поддержка по всему Казахстану и миру. Ремонт, сборка ПК и обслуживание техники с выездом по Алматы и пригороду.',
                 'hero.feature1': 'Бесплатная диагностика',
                 'hero.feature2': 'Скидка -30% на AnyDesk',
                 'hero.feature3': 'Гарантия 14 дней',
@@ -1601,12 +1680,14 @@
                 'hero.ctaSecondary': 'Рассчитать стоимость',
                 'profile.role': 'ИТ-Инженер',
                 'profile.experience': 'Опыт работы более 8 лет',
-                'profile.region': 'Весь мир (удаленно) / Абакан (выезд)',
+                'profile.region': 'Казахстан и весь мир (удаленно) / Алматы и пригород (выезд)',
                 'profile.b2b': 'B2B сопровождение, 1С и сайты под ключ:',
                 'profile.remote': 'Удаленная помощь по всему миру:',
                 'profile.remoteDiscount': 'Скидка -30%',
-                'profile.outcall': 'Выезд (Абакан и пригород):',
+                'profile.outcall': 'Выезд (Алматы и пригород):',
                 'profile.diagnostics': 'Диагностика проблемы:',
+                'price.from': 'от',
+                'price.perHour': 'в час',
                 'profile.quickNeed': 'Нужно срочно решить проблему?',
                 'profile.quickText': 'Подключусь удаленно через AnyDesk прямо сейчас со скидкой 30%',
                 'services.badge': 'Прозрачные цены без скрытых платежей',
@@ -1619,9 +1700,9 @@
                 'calculator.remoteLabel': 'Удаленно через AnyDesk',
                 'calculator.remoteHint': 'Скидка -30% на все выбранные услуги',
                 'calculator.locationLabel': 'Зона выезда к вам:',
-                'calculator.location1': 'Красный Абакан / МПС — Бесплатно (0 ₽)',
-                'calculator.location2': 'По г. Абакану (+500 ₽)',
-                'calculator.location3': 'До 10 км от Абакана (+1 000 ₽)',
+                'calculator.location1': 'Без выезда (0 ₽)',
+                'calculator.location2': 'По г. Алматы (+{{price:1000}})',
+                'calculator.location3': 'До 10 км за городом (+{{price:2500}})',
                 'calculator.servicesTotal': 'Услуги:',
                 'calculator.discountLabel': 'Скидка AnyDesk (-30%):',
                 'calculator.outcallLabel': 'Выезд:',
@@ -1638,20 +1719,20 @@
                 'remote.step3Text': 'Вам не нужно платить за выезд, а я экономлю время на дорогу.',
                 'remote.button': 'Подключиться удаленно сейчас',
                 'remote.cardTitle': 'Экономия денег и времени',
-                'remote.cardText': 'Простая удаленная консультация или устранение неполадок — всего 700 руб./час вместо полноценного выезда.',
+                'remote.cardText': 'Простая удаленная консультация или устранение неполадок — всего {{price:700}} в час вместо полноценного выезда.',
                 'remote.cardSafe': 'Безопасно: подключение прерывается при закрытии программы.',
                 'remote.cardPrivate': 'Конфиденциально: доступ только с вашего разрешения.',
                 'coverage.badge': 'География физических услуг',
-                'coverage.title': 'Физический ремонт (Абакан и пригород)',
-                'coverage.subtitle': 'Выезд мастера для сборки и аппаратного ремонта техники (Удаленная настройка — по всей РФ)',
-                'coverage.zone1Label': 'Бесплатный выезд',
-                'coverage.zone1Title': 'Красный Абакан и МПС',
-                'coverage.zone1Text': 'Выезд мастера и полная диагностика осуществляются бесплатно.',
+                'coverage.title': 'Физический ремонт (Алматы и пригород)',
+                'coverage.subtitle': 'Выезд мастера для сборки и аппаратного ремонта техники (удаленная настройка — по всему Казахстану)',
+                'coverage.zone1Label': 'Бесплатная диагностика',
+                'coverage.zone1Title': 'Онлайн или по телефону',
+                'coverage.zone1Text': 'Первичная консультация и диагностика по телефону бесплатны.',
                 'coverage.zone2Label': 'По городу',
-                'coverage.zone2Title': 'Весь г. Абакан',
+                'coverage.zone2Title': 'Весь г. Алматы',
                 'coverage.zone2Text': 'Быстрый выезд в любой район города в течение 30-50 минут.',
                 'coverage.zone3Label': 'Пригород',
-                'coverage.zone3Title': 'До 10 км от Абакана',
+                'coverage.zone3Title': 'До 10 км за городом',
                 'coverage.zone3Text': 'Выезд в близлежащие поселки и дачные массивы по договоренности.',
                 'faq.badge': 'Вопросы и гарантии',
                 'faq.title': 'Часто задаваемые вопросы',
@@ -1661,7 +1742,7 @@
                 'faq.q2': 'Сохранятся ли мои фотографии и файлы при переустановке?',
                 'faq.a2': 'Да! Перед переустановкой Windows я обязательно копирую все важные документы, фотографии и семейные архивы на резервный носитель. Ваши файлы останутся в полной сохранности.',
                 'faq.q3': 'Кто покупает комплектующие при сборке или апгрейде?',
-                'faq.a3': 'Комплектующие приобретаются за ваш счет. Я подскажу, где самые выгодные цены и качественные детали в Абакане. Также вы можете заказать услугу «Сборка ПК под ключ» (6 000 руб.), и я полностью возьму закупку, сборку и доставку на себя.',
+                'faq.a3': 'Комплектующие приобретаются за ваш счет. Я подскажу, где найти выгодные цены и качественные детали в Алматы. Также вы можете заказать услугу «Сборка ПК под ключ» ({{price:6000}}), и я полностью возьму закупку, сборку и доставку на себя.',
                 'faq.q4': 'Безопасно ли пускать мастера через AnyDesk?',
                 'faq.a4': 'Абсолютно. Вы видите все действия на мониторе в реальном времени. Без вашего подтверждения подключиться невозможно, а после закрытия программы доступ сразу аннулируется.',
                 'contact.badge': 'Свяжитесь со мной',
@@ -1670,7 +1751,7 @@
                 'contact.phoneLabel': 'Телефон для связи',
                 'contact.emailLabel': 'Электронная почта',
                 'contact.regionLabel': 'Регион работы',
-                'contact.regionText': 'Весь мир (удаленно) / Абакан (выезд)',
+                'contact.regionText': 'Казахстан и весь мир (удаленно) / Алматы и пригород (выезд)',
                 'contact.formTitle': 'Оставить заявку на ремонт',
                 'contact.formSubtitle': 'Заполните форму, и Артур перезвонит вам в течение 10 минут',
                 'contact.nameLabel': 'Ваше имя',
@@ -1713,8 +1794,8 @@
                 'calculator.noteSuffix': 'Итого',
             },
             en: {
-                title: 'Worldwide Remote IT Support, Websites & 1C | Artur Atarov',
-                metaDescription: 'Remote IT support worldwide: business website development, 1C setup, digital signatures and cash registers. On-site PC repair and assembly in Abakan.',
+                title: 'IT Services in Kazakhstan & Almaty: Websites, 1C | Artur Atarov',
+                metaDescription: 'Website development, 1C setup and remote IT support across Kazakhstan and worldwide. On-site computer repair and assembly in Almaty and nearby areas.',
                 'nav.services': 'Services',
                 'nav.calculator': 'Calculator',
                 'nav.remote': 'Remote',
@@ -1731,8 +1812,8 @@
                 'hero.badge': 'Reliable IT partner for your business',
                 'hero.title': 'Website creation, 1C setup and',
                 'hero.titleAccent': 'remote support',
-                'hero.titleTail': 'around the world',
-                'hero.desc': 'Website development of any complexity, 1C setup, digital signatures and cash registers anywhere in the world. Fast repair, PC assembly and technical maintenance with on-site service in Abakan.',
+                'hero.titleTail': 'across Kazakhstan and worldwide',
+                'hero.desc': 'Website development of any complexity, 1C setup and remote IT support across Kazakhstan and worldwide. On-site computer repair, assembly and maintenance in Almaty and nearby areas.',
                 'hero.feature1': 'Free diagnosis',
                 'hero.feature2': '30% discount on AnyDesk',
                 'hero.feature3': '14-day warranty',
@@ -1740,12 +1821,14 @@
                 'hero.ctaSecondary': 'Estimate cost',
                 'profile.role': 'IT Engineer',
                 'profile.experience': '8+ years of experience',
-                'profile.region': 'Worldwide (remote) / Abakan (on-site)',
+                'profile.region': 'Kazakhstan & worldwide (remote) / Almaty & nearby areas (on-site)',
                 'profile.b2b': 'B2B support, 1C and turnkey websites:',
                 'profile.remote': 'Remote help worldwide:',
                 'profile.remoteDiscount': '30% discount',
-                'profile.outcall': 'On-site service (Abakan and suburbs):',
+                'profile.outcall': 'On-site service (Almaty and suburbs):',
                 'profile.diagnostics': 'Problem diagnostics:',
+                'price.from': 'from',
+                'price.perHour': 'per hour',
                 'profile.quickNeed': 'Need a fast fix?',
                 'profile.quickText': 'I can connect remotely via AnyDesk right now with a 30% discount',
                 'services.badge': 'Transparent prices with no hidden fees',
@@ -1758,9 +1841,9 @@
                 'calculator.remoteLabel': 'Remote via AnyDesk',
                 'calculator.remoteHint': '30% discount on all selected services',
                 'calculator.locationLabel': 'Service area:',
-                'calculator.location1': 'Red Abakan / MPS — Free (0 ₽)',
-                'calculator.location2': 'Within Abakan (+500 ₽)',
-                'calculator.location3': 'Up to 10 km from Abakan (+1,000 ₽)',
+                'calculator.location1': 'No visit ({{price:0}})',
+                'calculator.location2': 'Within Almaty (+{{price:1000}})',
+                'calculator.location3': 'Up to 10 km outside the city (+{{price:2500}})',
                 'calculator.servicesTotal': 'Services:',
                 'calculator.discountLabel': 'AnyDesk discount (-30%):',
                 'calculator.outcallLabel': 'Visit:',
@@ -1777,20 +1860,20 @@
                 'remote.step3Text': 'You do not pay for a visit, and I save time on travel.',
                 'remote.button': 'Connect remotely now',
                 'remote.cardTitle': 'Save time and money',
-                'remote.cardText': 'A simple remote consultation or troubleshooting is only <strong class="text-emerald-400">700 rubles/hour</strong> instead of a full visit.',
+                'remote.cardText': 'A simple remote consultation or troubleshooting is only <strong class="text-emerald-400">{{price:700}} per hour</strong> instead of a full visit.',
                 'remote.cardSafe': 'Safe: the connection is interrupted when the program is closed.',
                 'remote.cardPrivate': 'Confidential: access only with your permission.',
                 'coverage.badge': 'On-site service geography',
-                'coverage.title': 'Physical repair (Abakan and suburbs)',
-                'coverage.subtitle': 'Technician visit for assembly and hardware repairs (remote setup across all of Russia)',
-                'coverage.zone1Label': 'Free visit',
-                'coverage.zone1Title': 'Red Abakan and MPS',
-                'coverage.zone1Text': 'Technician visit and full diagnostics are free of charge.',
+                'coverage.title': 'On-site repair (Almaty and suburbs)',
+                'coverage.subtitle': 'On-site PC assembly and hardware repairs (remote support throughout Kazakhstan)',
+                'coverage.zone1Label': 'Free diagnostics',
+                'coverage.zone1Title': 'Online or by phone',
+                'coverage.zone1Text': 'Initial consultation and diagnostics by phone are free.',
                 'coverage.zone2Label': 'Within the city',
-                'coverage.zone2Title': 'All of Abakan',
+                'coverage.zone2Title': 'All of Almaty',
                 'coverage.zone2Text': 'Fast visit to any district of the city within 30–50 minutes.',
                 'coverage.zone3Label': 'Suburbs',
-                'coverage.zone3Title': 'Up to 10 km from Abakan',
+                'coverage.zone3Title': 'Up to 10 km outside the city',
                 'coverage.zone3Text': 'Visit to nearby villages and cottages by arrangement.',
                 'faq.badge': 'Questions and guarantees',
                 'faq.title': 'Frequently asked questions',
@@ -1800,7 +1883,7 @@
                 'faq.q2': 'Will my photos and files be preserved during reinstallation?',
                 'faq.a2': 'Yes! Before reinstalling Windows, I always back up all important documents, photos and family archives to a safe storage. Your files remain fully protected.',
                 'faq.q3': 'Who buys the components for assembly or upgrades?',
-                'faq.a3': 'You buy the components yourself. I will advise where to find the best prices and quality parts in Abakan. You can also order the “PC build from scratch” service (6,000 rubles), and I will take full responsibility for procurement, assembly and delivery.',
+                'faq.a3': 'You buy the components yourself. I will advise where to find good prices and quality parts in Almaty. You can also order the “PC build from scratch” service ({{price:6000}}), and I will take full responsibility for procurement, assembly and delivery.',
                 'faq.q4': 'Is it safe to let a technician in through AnyDesk?',
                 'faq.a4': 'Absolutely. You see all actions on the monitor in real time. No connection is possible without your confirmation, and access is immediately revoked when the program closes.',
                 'contact.badge': 'Contact me',
@@ -1809,7 +1892,7 @@
                 'contact.phoneLabel': 'Phone for contact',
                 'contact.emailLabel': 'Email',
                 'contact.regionLabel': 'Service region',
-                'contact.regionText': 'Worldwide (remote) / Abakan (on-site)',
+                'contact.regionText': 'Kazakhstan & worldwide (remote) / Almaty & nearby areas (on-site)',
                 'contact.formTitle': 'Leave a repair request',
                 'contact.formSubtitle': 'Fill out the form and Artur will call you back within 10 minutes',
                 'contact.nameLabel': 'Your name',
@@ -1852,8 +1935,8 @@
                 'calculator.noteSuffix': 'Total',
             },
             sr: {
-                title: 'IT podrška širom sveta na daljinu: sajtovi i 1C | Artur Atarov',
-                metaDescription: 'Udaljena IT podrška širom sveta: izrada poslovnih sajtova, podešavanje 1C, elektronskih potpisa i kasa. Popravka i sklapanje računara uz dolazak u Abakan.',
+                title: 'IT usluge u Kazahstanu i Almatiju: sajtovi, 1C | Artur Atarov',
+                metaDescription: 'Izrada sajtova, podešavanje 1C i udaljena IT podrška širom Kazahstana i sveta. Popravka i sklapanje računara na adresi u Almatiju i okolini.',
                 'nav.services': 'Usluge',
                 'nav.calculator': 'Kalkulator',
                 'nav.remote': 'Udaljeno',
@@ -1870,8 +1953,8 @@
                 'hero.badge': 'Pouzdan IT partner za vaš biznis',
                 'hero.title': 'Izrada web sajtova, podešavanje 1C i',
                 'hero.titleAccent': 'udaljena podrška',
-                'hero.titleTail': 'po celom svetu',
-                'hero.desc': 'Izrada web sajtova bilo koje složenosti, podešavanje 1C, elektronskih potpisa i kasa bilo gde u svetu. Brza popravka, sastavljanje računara i tehničko održavanje sa dolaskom u Abakanu.',
+                'hero.titleTail': 'širom Kazahstana i sveta',
+                'hero.desc': 'Izrada web sajtova bilo koje složenosti, podešavanje 1C i udaljena IT podrška širom Kazahstana i sveta. Popravka, sklapanje računara i održavanje uz dolazak u Almaty i okolinu.',
                 'hero.feature1': 'Besplatna dijagnoza',
                 'hero.feature2': 'Popust 30% na AnyDesk',
                 'hero.feature3': 'Garancija 14 dana',
@@ -1879,12 +1962,14 @@
                 'hero.ctaSecondary': 'Izračunaj cenu',
                 'profile.role': 'IT inženjer',
                 'profile.experience': 'Više od 8 godina iskustva',
-                'profile.region': 'Cel svet (udaljeno) / Abakan (dolazak)',
+                'profile.region': 'Kazahstan i ceo svet (udaljeno) / Almaty i okolina (dolazak)',
                 'profile.b2b': 'B2B podrška, 1C i sajtovi pod ključ:',
                 'profile.remote': 'Udaljena pomoć po celom svetu:',
                 'profile.remoteDiscount': 'Popust -30%',
-                'profile.outcall': 'Dolazak (Abakan i okolica):',
+                'profile.outcall': 'Dolazak (Almaty i okolina):',
                 'profile.diagnostics': 'Dijagnoza problema:',
+                'price.from': 'od',
+                'price.perHour': 'na sat',
                 'profile.quickNeed': 'Treba brzo rešiti problem?',
                 'profile.quickText': 'Spojio bih se odmah udaljeno preko AnyDesk-a sa popustom od 30%',
                 'services.badge': 'Transparentne cene bez skrivenih troškova',
@@ -1897,9 +1982,9 @@
                 'calculator.remoteLabel': 'Udaljeno preko AnyDesk-a',
                 'calculator.remoteHint': 'Popust -30% na sve izabrane usluge',
                 'calculator.locationLabel': 'Zona dolaska:',
-                'calculator.location1': 'Crveni Abakan / MPS — Besplatno (0 ₽)',
-                'calculator.location2': 'Po gradu Abakanu (+500 ₽)',
-                'calculator.location3': 'Do 10 km od Abakana (+1 000 ₽)',
+                'calculator.location1': 'Bez dolaska ({{price:0}})',
+                'calculator.location2': 'U gradu Almatyju (+{{price:1000}})',
+                'calculator.location3': 'Do 10 km izvan grada (+{{price:2500}})',
                 'calculator.servicesTotal': 'Usluge:',
                 'calculator.discountLabel': 'AnyDesk popust (-30%):',
                 'calculator.outcallLabel': 'Dolazak:',
@@ -1916,20 +2001,20 @@
                 'remote.step3Text': 'Ne morate plaćati dolazak, a ja uštedim vreme na putovanju.',
                 'remote.button': 'Poveži se udaljeno sada',
                 'remote.cardTitle': 'Ušteda novca i vremena',
-                'remote.cardText': 'Jednostavna udaljena konsultacija ili uklanjanje problema — svega <strong class="text-emerald-400">700 rub./sat</strong> umesto punog dolaska.',
+                'remote.cardText': 'Jednostavna udaljena konsultacija ili rešavanje problema — samo <strong class="text-emerald-400">{{price:700}} na sat</strong> umesto punog dolaska.',
                 'remote.cardSafe': 'Sigurno: veza se prekida kada se program zatvori.',
                 'remote.cardPrivate': 'Poverljivo: pristup je moguć samo uz vaše odobrenje.',
                 'coverage.badge': 'Geografija fizičkih usluga',
-                'coverage.title': 'Fizička popravka (Abakan i okolina)',
-                'coverage.subtitle': 'Dolazak majstora za montažu i hardversku popravku (udaljeno podešavanje — po celoj Rusiji)',
-                'coverage.zone1Label': 'Besplatan dolazak',
-                'coverage.zone1Title': 'Crveni Abakan i MPS',
-                'coverage.zone1Text': 'Dolazak majstora i potpuna dijagnoza su besplatni.',
+                'coverage.title': 'Popravke na adresi (Almaty i okolina)',
+                'coverage.subtitle': 'Dolazak radi sklapanja računara i hardverskih popravki (udaljena podrška širom Kazahstana)',
+                'coverage.zone1Label': 'Besplatna dijagnostika',
+                'coverage.zone1Title': 'Onlajn ili telefonom',
+                'coverage.zone1Text': 'Početna konsultacija i dijagnostika telefonom su besplatne.',
                 'coverage.zone2Label': 'Po gradu',
-                'coverage.zone2Title': 'Ceo grad Abakan',
+                'coverage.zone2Title': 'Ceo grad Almaty',
                 'coverage.zone2Text': 'Brz dolazak u bilo koji deo grada u roku 30–50 minuta.',
                 'coverage.zone3Label': 'Predgrađe',
-                'coverage.zone3Title': 'Do 10 km od Abakana',
+                'coverage.zone3Title': 'Do 10 km izvan grada',
                 'coverage.zone3Text': 'Dolazak u okolna naselja i vikendice po dogovoru.',
                 'faq.badge': 'Pitanja i garancija',
                 'faq.title': 'Najčešća pitanja',
@@ -1939,7 +2024,7 @@
                 'faq.q2': 'Da li se moje fotografije i fajlovi čuvaju prilikom reinstalacije?',
                 'faq.a2': 'Da! Pre reinstalacije Windows-a, sve važne dokumente, fotografije i obiteljske arhive sačuvam na rezervni medij. Vaši fajlovi ostaju potpuno sigurni.',
                 'faq.q3': 'Ko kupuje komponente prilikom montaže ili nadogradnje?',
-                'faq.a3': 'Komponente kupujete vi. Pokažem gde su najpovoljnije cene i kvalitetni delovi u Abakanu. Takođe možete naručiti uslugu “Sastavljanje računara pod ključ” (6 000 rubalja), a ja preuzimam kompletnu nabavku, montažu i dostavu.',
+                'faq.a3': 'Komponente kupujete vi. Mogu vam preporučiti gde da pronađete povoljne cene i kvalitetne delove u Almatyju. Možete naručiti i uslugu „Sklapanje računara po sistemu ključ u ruke” ({{price:6000}}), a ja preuzimam nabavku, sklapanje i dostavu.',
                 'faq.q4': 'Da li je bezbedno pustiti majstora preko AnyDesk-a?',
                 'faq.a4': 'Apsolutno. U realnom vremenu vidite sve radnje na ekranu. Bez vašeg odobrenja nije moguće povezivanje, a po zatvaranju programa pristup se odmah poništava.',
                 'contact.badge': 'Kontaktirajte me',
@@ -1948,7 +2033,7 @@
                 'contact.phoneLabel': 'Telefon za kontakt',
                 'contact.emailLabel': 'E-mail',
                 'contact.regionLabel': 'Regija rada',
-                'contact.regionText': 'Cel svet (udaljeno) / Abakan (dolazak)',
+                'contact.regionText': 'Kazahstan i ceo svet (udaljeno) / Almaty i okolina (dolazak)',
                 'contact.formTitle': 'Ostavite zahtev za popravku',
                 'contact.formSubtitle': 'Popunite formu i Artur će vas pozvati u roku od 10 minuta',
                 'contact.nameLabel': 'Vaše ime',
@@ -1992,6 +2077,148 @@
             }
         };
 
+        translations.kk = {
+            title: 'Қазақстандағы IT-қызметтер: сайттар, 1С — Артур Атаров',
+            metaDescription: 'Қазақстан бойынша қашықтан IT-қолдау, сайт әзірлеу және 1С баптау. Алматы мен қала маңында компьютер жөндеу және құрастыру.',
+            'nav.services': 'Қызметтер',
+            'nav.calculator': 'Калькулятор',
+            'nav.remote': 'Қашықтан',
+            'nav.coverage': 'Қызмет көрсету аумағы',
+            'nav.faq': 'Жиі қойылатын сұрақтар',
+            'header.status': 'Әлем бойынша қашықтан',
+            'header.cta': 'Маман шақыру',
+            'mobile.services': 'Қызметтер мен бағалар',
+            'mobile.calculator': 'Жөндеу калькуляторы',
+            'mobile.remote': 'Қашықтан көмек (AnyDesk)',
+            'mobile.coverage': 'Қызмет көрсету аумағы',
+            'mobile.faq': 'Сұрақтар мен жауаптар',
+            'mobile.callback': 'Тегін қоңырауға тапсырыс беру',
+            'hero.badge': 'Сіздің бизнесіңізге сенімді IT-серіктес',
+            'hero.title': 'Сайт жасау, 1С баптау және',
+            'hero.titleAccent': 'қашықтан қолдау',
+            'hero.titleTail': 'бүкіл Қазақстан мен әлем бойынша',
+            'hero.desc': 'Кез келген күрделіліктегі сайттарды әзірлеу, 1С баптау және Қазақстан мен әлем бойынша қашықтан IT-қолдау. Алматы мен қала маңында компьютер жөндеу, құрастыру және техникалық қызмет көрсету.',
+            'hero.feature1': 'Тегін диагностика',
+            'hero.feature2': 'AnyDesk арқылы 30% жеңілдік',
+            'hero.feature3': '14 күндік кепілдік',
+            'hero.ctaPrimary': 'Кеңес алу',
+            'hero.ctaSecondary': 'Құнын есептеу',
+            'profile.role': 'IT-инженер',
+            'profile.experience': '8 жылдан астам тәжірибе',
+            'profile.region': 'Қазақстан мен әлем бойынша (қашықтан) / Алматы және қала маңы (орнында)',
+            'profile.b2b': 'B2B қолдау, 1С және дайын сайттар:',
+            'profile.remote': 'Әлем бойынша қашықтан көмек:',
+            'profile.remoteDiscount': '30% жеңілдік',
+            'profile.outcall': 'Алматы және қала маңы бойынша шығу:',
+            'profile.diagnostics': 'Мәселені диагностикалау:',
+            'price.from': 'бастап',
+            'price.perHour': 'сағатына',
+            'profile.quickNeed': 'Мәселені тез шешу керек пе?',
+            'profile.quickText': 'AnyDesk арқылы дәл қазір қашықтан қосылып, 30% жеңілдік жасаймын',
+            'services.badge': 'Жасырын төлемсіз ашық бағалар',
+            'services.title': 'Қызметтер тізімі',
+            'services.subtitle': 'Кепілдігі бар дайын нәтижеге қол жеткізесіз. Қашықтан орындалған жұмысқа (AnyDesk/RDP) 30% жеңілдік беріледі!',
+            'calculator.badge': 'Қызметтер калькуляторы',
+            'calculator.title': 'Шамамен құнын 10 секундта есептеңіз',
+            'calculator.subtitle': 'Қажетті қызметтер мен жұмыс форматын таңдаңыз',
+            'calculator.label': 'Қажетті қызметтерді белгілеңіз:',
+            'calculator.remoteLabel': 'AnyDesk арқылы қашықтан',
+            'calculator.remoteHint': 'Таңдалған қызметтердің барлығына 30% жеңілдік',
+            'calculator.locationLabel': 'Қызмет көрсету аумағы:',
+            'calculator.location1': 'Шығусыз ({{price:0}})',
+            'calculator.location2': 'Алматы қаласы бойынша (+{{price:1000}})',
+            'calculator.location3': 'Қаладан 10 км-ге дейін (+{{price:2500}})',
+            'calculator.servicesTotal': 'Қызметтер:',
+            'calculator.discountLabel': 'AnyDesk жеңілдігі (-30%):',
+            'calculator.outcallLabel': 'Шығу ақысы:',
+            'calculator.totalLabel': 'Төлеуге барлығы:',
+            'calculator.submitButton': 'Жеңілдікпен өтінім жіберу',
+            'remote.badge': 'Үнем және жылдамдық',
+            'remote.title': 'AnyDesk арқылы компьютерге қашықтан көмек',
+            'remote.text': 'Мәселені қазір шешуге болса, маманды бірнеше сағат күтудің қажеті не? Бағдарламалық ақаулардың, вирустар мен баптау мәселелерінің 90%-ы 20–40 минутта қашықтан шешіледі.',
+            'remote.step1Title': 'AnyDesk-ті тегін жүктеп алыңыз',
+            'remote.step1Text': 'Бағдарламаның көлемі небәрі 5 МБ, күрделі орнатуды қажет етпейді.',
+            'remote.step2Title': 'Қосылу нөмірін телефонмен айтыңыз',
+            'remote.step2Text': 'Экранда болып жатқанның бәрін нақты уақытта көресіз.',
+            'remote.step3Title': '30% жеңілдікпен нәтиже',
+            'remote.step3Text': 'Шығу ақысын төлемейсіз, ал мен жолға уақыт жоғалтпаймын.',
+            'remote.button': 'Қазір қашықтан қосылу',
+            'remote.cardTitle': 'Уақыт пен ақшаны үнемдеңіз',
+            'remote.cardText': 'Қарапайым қашықтан кеңес немесе ақауды түзету — бар болғаны <strong class="text-emerald-400">{{price:700}} сағатына</strong>.',
+            'remote.cardSafe': 'Қауіпсіз: бағдарлама жабылғанда байланыс үзіледі.',
+            'remote.cardPrivate': 'Құпиялылық: рұқсатыңызсыз қол жеткізу мүмкін емес.',
+            'coverage.badge': 'Орнында қызмет көрсету аумағы',
+            'coverage.title': 'Алматы және қала маңында жөндеу',
+            'coverage.subtitle': 'Компьютер құрастыру және құрылғыларды жөндеу үшін маманның шығуы (қашықтан қолдау — бүкіл Қазақстан бойынша)',
+            'coverage.zone1Label': 'Тегін диагностика',
+            'coverage.zone1Title': 'Онлайн немесе телефонмен',
+            'coverage.zone1Text': 'Алғашқы кеңес пен телефон арқылы диагностика тегін.',
+            'coverage.zone2Label': 'Қала ішінде',
+            'coverage.zone2Title': 'Бүкіл Алматы',
+            'coverage.zone2Text': 'Қаланың кез келген ауданына 30–50 минутта жедел шығу.',
+            'coverage.zone3Label': 'Қала маңы',
+            'coverage.zone3Title': 'Қаладан 10 км-ге дейін',
+            'coverage.zone3Text': 'Жақын елді мекендер мен саяжайларға келісім бойынша шығамын.',
+            'faq.badge': 'Сұрақтар мен кепілдіктер',
+            'faq.title': 'Жиі қойылатын сұрақтар',
+            'faq.subtitle': 'Барлық орындалған жұмысқа 14 күндік кепілдік',
+            'faq.q1': 'Орындалған жұмыстарға қандай кепілдік беріледі?',
+            'faq.a1': 'Барлық қызметке 14 күндік кепілдік беріледі. Осы мерзімде мәселе сол себеппен қайталанса, оны тегін түзетемін.',
+            'faq.q2': 'Қайта орнату кезінде фотоларым мен файлдарым сақтала ма?',
+            'faq.a2': 'Иә! Windows жүйесін қайта орнатпас бұрын маңызды құжаттарды, фотолар мен отбасылық мұрағаттарды сақтық көшірмеге көшіремін. Файлдарыңыз сақталады.',
+            'faq.q3': 'Компьютер құрастыруға арналған бөлшектерді кім сатып алады?',
+            'faq.a3': 'Бөлшектерді өз қаражатыңызға сатып аласыз. Алматыдан тиімді баға мен сапалы бөлшектерді табуға көмектесемін. Сондай-ақ компьютерді {{price:6000}} бағасына толық құрастыру қызметіне тапсырыс бере аласыз.',
+            'faq.q4': 'AnyDesk арқылы маманды қосу қауіпсіз бе?',
+            'faq.a4': 'Әрине. Экрандағы барлық әрекетті нақты уақытта көресіз. Рұқсатыңызсыз қосылу мүмкін емес, бағдарлама жабылғанда қолжетімділік бірден тоқтайды.',
+            'contact.badge': 'Хабарласыңыз',
+            'contact.title': 'Дәл қазір көмек керек пе?',
+            'contact.subtitle': 'Тегін кеңес пен телефон арқылы нақты диагностика алу үшін қоңырау шалыңыз!',
+            'contact.phoneLabel': 'Байланыс телефоны',
+            'contact.emailLabel': 'Электрондық пошта',
+            'contact.regionLabel': 'Қызмет көрсету аймағы',
+            'contact.regionText': 'Қазақстан мен әлем бойынша (қашықтан) / Алматы және қала маңы (орнында)',
+            'contact.formTitle': 'Жөндеуге өтінім қалдыру',
+            'contact.formSubtitle': 'Форманы толтырыңыз, Артур сізге 10 минут ішінде қоңырау шалады',
+            'contact.nameLabel': 'Атыңыз',
+            'contact.namePlaceholder': 'Мысалы: Александр',
+            'contact.phoneFieldLabel': 'Телефон нөмірі',
+            'contact.phonePlaceholder': '+7 (999) 000-00-00',
+            'contact.problemLabel': 'Компьютерге/ноутбукке не болды?',
+            'contact.problemPlaceholder': 'Қосылмайды, баяу істейді, маман керек...',
+            'contact.submitButton': 'Өтінім жіберу',
+            'contact.securityInfo': 'Деректер өтінімге жауап беру үшін пайдаланылады және хабарламаны жеткізу үшін FormToMail сервисіне жіберіледі.',
+            'privacy.consentPrefix': 'Жеке деректерімді өңдеуге сәйкесінше келісім беремін:',
+            'privacy.policyLink': 'Құпиялылық саясаты',
+            'privacy.footerLink': 'Құпиялылық саясаты',
+            'modal.title': 'Өтінім қалдыру',
+            'modal.subtitle': 'Маманның тегін кеңесі',
+            'modal.nameLabel': 'Аты',
+            'modal.namePlaceholder': 'Сізге қалай хабарласамын?',
+            'modal.phoneLabel': 'Телефон',
+            'modal.phonePlaceholder': '+7 (999) 000-00-00',
+            'modal.notesLabel': 'Ескертпе / есептелген сома',
+            'modal.notesPlaceholder': 'Қосымша ақпарат енгізіңіз немесе есептелген соманы өзгертіңіз...',
+            'modal.submitButton': 'Қоңырауды / өтінімді растау',
+            'footer.text': '© 2026 Артур Атаров. IT-қолдау, 1С және серверлерді баптау.',
+            'footer.contact': 'Телефон: +7 (980) 148-23-57 • Email: at.art7100@gmail.com',
+            'modal.quickConsultation': 'Жедел кеңес',
+            'modal.siteConsultation': 'Сайттан келген өтінім',
+            'modal.mainScreen': 'Басты беттен келген өтінім',
+            'modal.remoteSupport': 'AnyDesk арқылы қашықтан көмек сұрауы',
+            'modal.calculatorRequest': 'Калькулятордан келген өтінім',
+            'modal.defaultTitle': 'Өтінім қалдыру',
+            'modal.defaultNote': 'Кеңес және маманның шығуы',
+            'toast.selectService': 'Калькулятордан кемінде бір қызметті таңдаңыз',
+            'toast.success': 'Өтінім сәтті жіберілді! Жақын арада хабарласамын.',
+            'toast.serverError': 'Сервер қатесі орын алды. Қайталап көріңіз.',
+            'toast.networkError': 'Желі қатесі. Интернет байланысын тексеріңіз.',
+            'toast.sending': 'Жіберілуде...',
+            'calculator.notePrefix': 'Қызметтер',
+            'calculator.noteFormatRemote': 'Қашықтан (-30%)',
+            'calculator.noteFormatVisit': 'Маманның шығуы',
+            'calculator.noteSuffix': 'Барлығы'
+        };
+
         let currentLanguage = 'ru';
 
         const staticTranslations = {
@@ -2003,6 +2230,13 @@
                 'service1.item4': 'Доработка, поддержка и SEO-структура',
                 'service1.result': 'Результат: Готовый сайт, который помогает продавать и привлекать клиентов.',
                 'service1.cta': 'Хочу сайт уже завтра',
+                'serviceComplex.title': 'Комплексная разработка сайтов и веб-сервисов',
+                'serviceComplex.item1': 'Многостраничные сайты, корпоративные порталы и каталоги',
+                'serviceComplex.item2': 'SaaS-платформы и веб-сервисы с личными кабинетами',
+                'serviceComplex.item3': 'Интернет-магазины с оплатой товаров и услуг',
+                'serviceComplex.item4': 'Продажа электронных продуктов, онлайн-оплата и интеграции',
+                'serviceComplex.result': 'Подберу решение под ваши задачи и бизнес-процессы.',
+                'serviceComplex.cta': 'Нужен комплексный сайт',
                 'service2.title': '2. Настройка 1С, УТМ, ЭЦП, Рутокен и КриптоПро',
                 'service2.item1': 'Настройка и подключение 1С, касс, серверов и рабочих сервисов',
                 'service2.item2': 'Подключение и настройка УТМ, рабочих сред и доступа к ресурсам',
@@ -2024,7 +2258,7 @@
                 'service4.title': '5. Сборка ПК под ключ за 1 день',
                 'service4.item1': 'Подбор лучших комплектующих под ваш бюджет',
                 'service4.item2': 'Качественная сборка, кабель-менеджмент',
-                'service4.item3': 'Вариант «Полный цикл» (закупка + сборка) за 6 000 ₽',
+                'service4.item3': 'Вариант «Полный цикл» (закупка + сборка) за {{price:6000}}',
                 'service4.result': 'Результат: Мощный ПК с запасом на будущее.',
                 'service5.title': '6. Установка SSD и ОЗУ',
                 'service5.item1': 'Консультация и точный подбор комплектующих',
@@ -2034,7 +2268,7 @@
                 'service6.title': '7. Восстановление данных & Удаленка',
                 'service6.item1': 'Бесплатная диагностика возможности восстановления',
                 'service6.item2': 'Возврат фото/документов с флешек и дисков',
-                'service6.item3': 'Решение простых удаленных задач через AnyDesk (700 ₽/час)',
+                'service6.item3': 'Решение простых удаленных задач через AnyDesk ({{price:700}}/час)',
                 'service6.result': 'Результат: Быстрое решение проблемы / Файлы спасены.',
                 'calc.item1': 'Создание сайта под ключ любой сложности',
                 'calc.item2': 'Настройка 1С, ЭЦП, кассы, серверов (B2B)',
@@ -2052,6 +2286,13 @@
                 'service1.item4': 'Enhancements, support and SEO structure',
                 'service1.result': 'Result: a ready-made website that helps sell and attract clients.',
                 'service1.cta': 'I want a website by tomorrow',
+                'serviceComplex.title': 'Complete website and web platform development',
+                'serviceComplex.item1': 'Multi-page websites, corporate portals and catalogs',
+                'serviceComplex.item2': 'SaaS platforms and web services with user accounts',
+                'serviceComplex.item3': 'Online stores with payments for products and services',
+                'serviceComplex.item4': 'Digital product sales, online payments and integrations',
+                'serviceComplex.result': 'A solution tailored to your goals and business processes.',
+                'serviceComplex.cta': 'Need a complete website',
                 'service2.title': '2. Setting up 1C, UTM, electronic signatures, Rutoken and CryptoPro',
                 'service2.item1': 'Setup and connection of 1C, cash registers, servers and work services',
                 'service2.item2': 'Connection and setup of UTM, work environments and resource access',
@@ -2073,7 +2314,7 @@
                 'service4.title': '5. Turnkey PC assembly in 1 day',
                 'service4.item1': 'Selecting the best components for your budget',
                 'service4.item2': 'Quality assembly and cable management',
-                'service4.item3': 'Full-cycle option (procurement + assembly) for 6,000 ₽',
+                'service4.item3': 'Full-cycle option (procurement + assembly) for {{price:6000}}',
                 'service4.result': 'Result: a powerful PC with room for the future.',
                 'service5.title': '6. SSD and RAM installation',
                 'service5.item1': 'Consultation and precise component selection',
@@ -2083,7 +2324,7 @@
                 'service6.title': '7. Data recovery & remote support',
                 'service6.item1': 'Free diagnosis of recovery possibilities',
                 'service6.item2': 'Returning photos/documents from flash drives and disks',
-                'service6.item3': 'Solving simple remote tasks via AnyDesk (700 ₽/hour)',
+                'service6.item3': 'Solving simple remote tasks via AnyDesk ({{price:700}}/hour)',
                 'service6.result': 'Result: Fast issue resolution / files saved.',
                 'calc.item1': 'Website creation under key: any type',
                 'calc.item2': '1C setup, digital signatures, cash registers, servers (B2B)',
@@ -2101,6 +2342,13 @@
                 'service1.item4': 'Dorada, podrška i SEO struktura',
                 'service1.result': 'Rezultat: Gotov sajt koji pomaže da se prodaje i privuku klijenti.',
                 'service1.cta': 'Želim sajt već sutra',
+                'serviceComplex.title': 'Kompletna izrada sajtova i veb-platformi',
+                'serviceComplex.item1': 'Višestranični sajtovi, korporativni portali i katalozi',
+                'serviceComplex.item2': 'SaaS platforme i veb-servisi sa korisničkim nalozima',
+                'serviceComplex.item3': 'Internet prodavnice sa plaćanjem proizvoda i usluga',
+                'serviceComplex.item4': 'Prodaja digitalnih proizvoda, onlajn plaćanje i integracije',
+                'serviceComplex.result': 'Rešenje prilagođeno vašim ciljevima i poslovnim procesima.',
+                'serviceComplex.cta': 'Potreban mi je kompleksan sajt',
                 'service2.title': '2. Podešavanje 1C, UTM, elektronskih potpisa, Rutoken i CryptoPro',
                 'service2.item1': 'Podešavanje i povezivanje 1C, kasa, servera i radnih servisa',
                 'service2.item2': 'Povezivanje i podešavanje UTM, radnih okruženja i pristupa resursima',
@@ -2122,7 +2370,7 @@
                 'service4.title': '5. Sastavljanje računara pod ključ za 1 dan',
                 'service4.item1': 'Odabir najboljih komponenti za vaš budžet',
                 'service4.item2': 'Kvalitetno sastavljanje i organizacija kablova',
-                'service4.item3': 'Opcija “Pun ciklus” (nabavka + montaža) za 6 000 ₽',
+                'service4.item3': 'Opcija “Pun ciklus” (nabavka + montaža) za {{price:6000}}',
                 'service4.result': 'Rezultat: Moćan računar sa rezervom za budućnost.',
                 'service5.title': '6. Instalacija SSD i RAM-a',
                 'service5.item1': 'Konsultacija i precizan izbor komponenti',
@@ -2132,7 +2380,7 @@
                 'service6.title': '7. Obnova podataka & Udaljeno',
                 'service6.item1': 'Besplatna dijagnoza mogućnosti obnove',
                 'service6.item2': 'Vraćanje fotografija/dokumenata sa flešova i diskova',
-                'service6.item3': 'Rešavanje jednostavnih udaljenih zadataka preko AnyDesk-a (700 ₽/sat)',
+                'service6.item3': 'Rešavanje jednostavnih udaljenih zadataka preko AnyDesk-a ({{price:700}}/sat)',
                 'service6.result': 'Rezultat: Brzo rešavanje problema / fajlovi spašeni.',
                 'calc.item1': 'Izrada web sajta pod ključ',
                 'calc.item2': 'Podešavanje 1C, ECPP, kasa, servera (B2B)',
@@ -2144,12 +2392,111 @@
             }
         };
 
+        staticTranslations.kk = {
+            'service1.title': '1. Бизнеске арналған дайын сайттар жасау',
+            'service1.item1': 'Сату мен өтінім қабылдауға арналған лендинг',
+            'service1.item2': 'Интернет-дүкен және тауарлар каталогы',
+            'service1.item3': 'Корпоративтік сайт / компания сайты',
+            'service1.item4': 'Жақсарту, қолдау және SEO-құрылымы',
+            'service1.result': 'Нәтиже: сатуға және клиент тартуға көмектесетін дайын сайт.',
+            'service1.cta': 'Сайтты ертең алғым келеді',
+            'serviceComplex.title': 'Кешенді сайттар мен веб-сервистерді әзірлеу',
+            'serviceComplex.item1': 'Көпбетті сайттар, корпоративтік порталдар және каталогтар',
+            'serviceComplex.item2': 'Жеке кабинеттері бар SaaS платформалары мен веб-сервистер',
+            'serviceComplex.item3': 'Тауарлар мен қызметтерге төлем қабылдайтын интернет-дүкендер',
+            'serviceComplex.item4': 'Цифрлық өнімдерді сату, онлайн төлемдер және интеграциялар',
+            'serviceComplex.result': 'Сіздің мақсаттарыңыз бен бизнес-процестеріңізге сай шешім ұсынамын.',
+            'serviceComplex.cta': 'Кешенді сайт керек',
+            'service2.title': '2. 1С, УТМ, электрондық қолтаңба, Rutoken және CryptoPro баптау',
+            'service2.item1': '1С, кассалар, серверлер және жұмыс сервистерін қосу мен баптау',
+            'service2.item2': 'УТМ, жұмыс орталары және ресурстарға қолжетімділікті баптау',
+            'service2.item3': 'Электрондық қолтаңба, Rutoken және CryptoPro орнату мен баптау',
+            'service2.item4': 'Қызметкерлерге қолжетімділік пен қашықтан жұмысты баптау',
+            'service2.result': 'Нәтиже: бизнестің қауіпсіз әрі тұрақты жұмысы.',
+            'service2diag.title': '3. Компьютерді диагностикалау және тазалау',
+            'service2diag.item1': 'Компьютерді тексеру және шаңнан арнайы құралмен тазалау',
+            'service2diag.item2': 'Жинақтауыштарды (HDD/SSD) қателерге тексеру',
+            'service2diag.item3': 'Вирустарды, баннерлерді және қажетсіз файлдарды жою',
+            'service2diag.item4': 'Жеке ұсыныстар',
+            'service2diag.result': 'Нәтиже: компьютер баяуламай, қызып кетпейді.',
+            'service3.title': '4. Толық қайта орнату',
+            'service3.item1': 'Жеке файлдарыңызды толық сақтау',
+            'service3.item2': 'Windows пен драйверлерді таза орнату',
+            'service3.item3': 'Браузерлерді, архиваторларды және кеңсе бағдарламаларын баптау',
+            'service3.item4': 'Бағдарламаларды лицензиялауға көмек',
+            'service3.result': 'Нәтиже: жүйе жаңа компьютердей жұмыс істейді.',
+            'service4.title': '5. Компьютерді бір күнде толық құрастыру',
+            'service4.item1': 'Бюджетіңізге сай үздік бөлшектерді таңдау',
+            'service4.item2': 'Сапалы құрастыру және кабельдерді реттеу',
+            'service4.item3': 'Толық цикл: сатып алу және құрастыру — {{price:6000}}',
+            'service4.result': 'Нәтиже: болашаққа қоры бар қуатты компьютер.',
+            'service5.title': '6. SSD және жедел жад орнату',
+            'service5.item1': 'Кеңес және бөлшектерді дәл таңдау',
+            'service5.item2': 'SSD мен жылдам жадты орнату',
+            'service5.item3': 'Баптауларды жоғалтпай жүйені көшіру',
+            'service5.result': 'Нәтиже: ескі ноутбук 3–5 есе жылдамырақ жұмыс істейді.',
+            'service6.title': '7. Деректерді қалпына келтіру және қашықтан көмек',
+            'service6.item1': 'Қалпына келтіру мүмкіндігін тегін диагностикалау',
+            'service6.item2': 'Флеш-жадтар мен дискілерден фото/құжаттарды қайтару',
+            'service6.item3': 'AnyDesk арқылы қарапайым қашықтан тапсырмалар ({{price:700}}/сағ.)',
+            'service6.result': 'Нәтиже: мәселе тез шешіледі / файлдар сақталады.',
+            'calc.item1': 'Кез келген күрделіліктегі дайын сайт жасау',
+            'calc.item2': '1С, электрондық қолтаңба, касса және серверлерді баптау (B2B)',
+            'calc.item3': 'Шаң мен вирустардан тазалау және диагностика',
+            'calc.item4': 'Windows + драйверлер + Office қайта орнату',
+            'calc.item5': 'Жаңа SSD немесе жедел жад орнату',
+            'calc.item6': 'Компьютерді бір күнде құрастыру (жұмыс ақысы)',
+            'calc.item7': 'Жойылған файлдарды қалпына келтіру'
+        };
+
+        // Indicative RUB exchange rates from exchangerate-api.com, updated 2026-12-13.
+        const currencySettings = {
+            ru: { rate: 1, locale: 'ru-RU', symbol: '₽', position: 'after' },
+            en: { rate: 0.012105, locale: 'en-US', symbol: '$', position: 'before' },
+            sr: { rate: 1.313285, locale: 'sr-RS', symbol: 'RSD', position: 'after' },
+            kk: { rate: 5.683847, locale: 'kk-KZ', symbol: '₸', position: 'after' }
+        };
+
+        function formatCurrencyFromRubles(amount) {
+            const settings = currencySettings[currentLanguage];
+            const convertedAmount = amount * settings.rate;
+            const roundingStep = convertedAmount >= 1000 ? 50 : 5;
+            const roundedAmount = Math.round(convertedAmount / roundingStep) * roundingStep;
+            const formattedAmount = new Intl.NumberFormat(settings.locale, { maximumFractionDigits: 0 }).format(roundedAmount);
+            return settings.position === 'before'
+                ? `${settings.symbol}${formattedAmount}`
+                : `${formattedAmount} ${settings.symbol}`;
+        }
+
+        function localizePriceTokens(text) {
+            return text.replace(/\{\{price:(\d+)\}\}/g, (_, amount) => formatCurrencyFromRubles(Number(amount)));
+        }
+
+        function updateLocalizedPrices() {
+            document.querySelectorAll('[data-price-rub], [data-price-rub-min]').forEach(el => {
+                let priceText;
+                if (el.dataset.priceRubMin !== undefined) {
+                    priceText = `${formatCurrencyFromRubles(Number(el.dataset.priceRubMin))} – ${formatCurrencyFromRubles(Number(el.dataset.priceRubMax))}`;
+                } else {
+                    priceText = formatCurrencyFromRubles(Number(el.dataset.priceRub));
+                }
+
+                if (el.dataset.pricePrefix === 'from') {
+                    priceText = `${getText('price.from')} ${priceText}`;
+                }
+                if (el.dataset.priceHourRub !== undefined) {
+                    priceText += ` / ${formatCurrencyFromRubles(Number(el.dataset.priceHourRub))} ${getText('price.perHour')}`;
+                }
+                el.textContent = priceText;
+            });
+        }
+
         function getText(key) {
-            return translations[currentLanguage]?.[key] || translations.ru[key] || key;
+            return localizePriceTokens(translations[currentLanguage]?.[key] || translations.ru[key] || key);
         }
 
         function getStaticText(key) {
-            return staticTranslations[currentLanguage]?.[key] || staticTranslations.ru[key] || key;
+            return localizePriceTokens(staticTranslations[currentLanguage]?.[key] || staticTranslations.ru[key] || key);
         }
 
         function syncLanguageSelectorUI() {
@@ -2161,7 +2508,7 @@
 
             triggerLabels.forEach(label => {
                 if (label) {
-                    label.textContent = langCode === 'SR' ? 'SRB' : langCode;
+                    label.textContent = { SR: 'SRB', KK: 'KZ' }[langCode] || langCode;
                 }
             });
 
@@ -2190,6 +2537,9 @@
             currentLanguage = lang;
             document.documentElement.lang = lang === 'sr' ? 'sr' : lang;
             document.title = dict.title;
+            document.querySelectorAll('a[href^="privacy-policy.html"]').forEach(link => {
+                link.href = `privacy-policy.html?lang=${encodeURIComponent(lang)}`;
+            });
 
             const descriptionMeta = document.querySelector('meta[name="description"]');
             if (descriptionMeta) {
@@ -2208,20 +2558,20 @@
 
             const ogLocaleMeta = document.querySelector('meta[property="og:locale"]');
             if (ogLocaleMeta) {
-                ogLocaleMeta.setAttribute('content', { ru: 'ru_RU', en: 'en_US', sr: 'sr_RS' }[lang]);
+                ogLocaleMeta.setAttribute('content', { ru: 'ru_RU', en: 'en_US', sr: 'sr_RS', kk: 'kk_KZ' }[lang]);
             }
 
             document.querySelectorAll('[data-i18n-html]').forEach(el => {
                 const key = el.dataset.i18nHtml;
                 if (dict[key]) {
-                    el.innerHTML = dict[key];
+                    el.innerHTML = localizePriceTokens(dict[key]);
                 }
             });
 
             document.querySelectorAll('[data-i18n]').forEach(el => {
                 const key = el.dataset.i18n;
                 if (dict[key]) {
-                    el.textContent = dict[key];
+                    el.textContent = localizePriceTokens(dict[key]);
                 }
             });
 
@@ -2239,6 +2589,8 @@
                 }
             });
 
+            updateLocalizedPrices();
+
             document.querySelectorAll('.lang-menu').forEach(menu => {
                 menu.classList.remove('is-open');
                 menu.setAttribute('aria-hidden', 'true');
@@ -2248,6 +2600,7 @@
             });
 
             syncLanguageSelectorUI();
+            calculateTotal();
         }
 
         // Calculator Logic
@@ -2284,12 +2637,10 @@
             }
 
             const total = Math.max(0, subtotal - discount + outcallFee);
-            const locale = currentLanguage === 'en' ? 'en-US' : currentLanguage === 'sr' ? 'sr-RS' : 'ru-RU';
-
-            document.getElementById('calc-subtotal-text').innerText = subtotal.toLocaleString(locale) + ' ₽';
-            document.getElementById('calc-discount-text').innerText = '-' + discount.toLocaleString(locale) + ' ₽';
-            document.getElementById('calc-outcall-text').innerText = outcallFee > 0 ? '+' + outcallFee.toLocaleString(locale) + ' ₽' : '0 ₽';
-            document.getElementById('calc-final-total').innerText = total.toLocaleString(locale) + ' ₽';
+            document.getElementById('calc-subtotal-text').innerText = formatCurrencyFromRubles(subtotal);
+            document.getElementById('calc-discount-text').innerText = '-' + formatCurrencyFromRubles(discount);
+            document.getElementById('calc-outcall-text').innerText = outcallFee > 0 ? '+' + formatCurrencyFromRubles(outcallFee) : formatCurrencyFromRubles(0);
+            document.getElementById('calc-final-total').innerText = formatCurrencyFromRubles(total);
 
             return {
                 subtotal,
@@ -2312,7 +2663,7 @@
                 return;
             }
 
-            const noteText = `${getText('calculator.notePrefix')}: ${calcData.selectedServices.join(', ')}. ${getText('calculator.noteFormatRemote')}: ${calcData.isRemote ? getText('calculator.noteFormatRemote') : getText('calculator.noteFormatVisit')}. ${getText('calculator.noteSuffix')}: ${calcData.total} ₽`;
+            const noteText = `${getText('calculator.notePrefix')}: ${calcData.selectedServices.join(', ')}. ${getText('calculator.noteFormatRemote')}: ${calcData.isRemote ? getText('calculator.noteFormatRemote') : getText('calculator.noteFormatVisit')}. ${getText('calculator.noteSuffix')}: ${formatCurrencyFromRubles(calcData.total)}`;
             openModal(getText('modal.calculatorRequest'), noteText);
         }
 
@@ -2529,8 +2880,8 @@
         });
 
         window.addEventListener('DOMContentLoaded', () => {
-            applyLanguage('ru');
-            calculateTotal();
+            const requestedLanguage = new URLSearchParams(window.location.search).get('lang');
+            applyLanguage(translations[requestedLanguage] ? requestedLanguage : 'ru');
         });
     
         // Lightweight motion system: no extra runtime library required.

@@ -30,6 +30,42 @@
             padding-block: 1.25rem;
         }
 
+        .policy-header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .policy-language {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+        }
+
+        .policy-language button {
+            padding: 0.45rem 0.7rem;
+            border: 1px solid #334155;
+            border-radius: 0.75rem;
+            background: rgba(15, 23, 42, 0.8);
+            color: #cbd5e1;
+            font: inherit;
+            font-size: 0.8rem;
+            cursor: pointer;
+        }
+
+        .policy-language button[aria-pressed="true"] {
+            border-color: rgba(34, 211, 238, 0.55);
+            background: rgba(34, 211, 238, 0.12);
+            color: #fff;
+        }
+
+        .policy-language button:focus-visible {
+            outline: 2px solid #22d3ee;
+            outline-offset: 2px;
+        }
+
         .policy-back,
         .policy-content a {
             color: #22d3ee;
@@ -114,60 +150,259 @@
 </head>
 <body>
     <header class="policy-header">
-        <a class="policy-back" href="/">← Вернуться на сайт</a>
+        <div class="policy-header-inner">
+            <a class="policy-back policy-home-link" href="index.html?lang=ru" data-policy-key="back">← Вернуться на сайт</a>
+            <nav class="policy-language" aria-label="Язык">
+                <button type="button" data-policy-lang="ru" aria-pressed="true">Русский</button>
+                <button type="button" data-policy-lang="en" aria-pressed="false">English</button>
+                <button type="button" data-policy-lang="sr" aria-pressed="false">Srpski</button>
+                <button type="button" data-policy-lang="kk" aria-pressed="false">Қазақша</button>
+            </nav>
+        </div>
     </header>
 
     <main class="policy-main">
         <article class="glass-card policy-card policy-content">
-            <p class="policy-eyebrow">Документы сайта</p>
-            <h1>Политика конфиденциальности</h1>
-            <p class="policy-updated">Последнее обновление: 10 октября 2026 года</p>
+            <p class="policy-eyebrow" data-policy-key="eyebrow">Документы сайта</p>
+            <h1 data-policy-key="heading">Политика конфиденциальности</h1>
+            <p class="policy-updated" data-policy-key="updated">Последнее обновление: 10 октября 2026 года</p>
 
-            <p>Настоящая политика описывает, какие персональные данные обрабатываются при использовании сайта <a href="https://atarovart.com/">atarovart.com</a>, для чего они используются и как пользователь может обратиться по вопросам их обработки.</p>
+            <p data-policy-key="intro">Настоящая политика описывает, какие персональные данные обрабатываются при использовании сайта <a href="https://atarovart.com/">atarovart.com</a>, для чего они используются и как пользователь может обратиться по вопросам их обработки.</p>
 
-            <h2>1. Оператор персональных данных</h2>
-            <p>Оператор: Атаров Артур Резванович, ИНН 540350016782.</p>
-            <p>По вопросам обработки персональных данных можно связаться по телефону <a href="tel:+79801482357">+7 (980) 148-23-57</a> или электронной почте <a href="mailto:at.art7100@gmail.com">at.art7100@gmail.com</a>.</p>
+            <h2 data-policy-key="section1">1. Оператор персональных данных</h2>
+            <p data-policy-key="operator">Оператор: Атаров Артур Резванович, ИНН 540350016782.</p>
+            <p data-policy-key="contact">По вопросам обработки персональных данных можно связаться по телефону <a href="tel:+79801482357">+7 (980) 148-23-57</a> или электронной почте <a href="mailto:at.art7100@gmail.com">at.art7100@gmail.com</a>.</p>
 
-            <h2>2. Какие данные обрабатываются</h2>
-            <p>Если пользователь отправляет форму на сайте, оператор может получить и обработать:</p>
+            <h2 data-policy-key="section2">2. Какие данные обрабатываются</h2>
+            <p data-policy-key="dataIntro">Если пользователь отправляет форму на сайте, оператор может получить и обработать:</p>
             <ul>
-                <li>имя;</li>
-                <li>номер телефона;</li>
-                <li>текст сообщения о проблеме, выбранной услуге или желаемой консультации;</li>
-                <li>сведения, которые пользователь добровольно укажет в заявке.</li>
+                <li data-policy-key="dataName">имя;</li>
+                <li data-policy-key="dataPhone">номер телефона;</li>
+                <li data-policy-key="dataMessage">текст сообщения о проблеме, выбранной услуге или желаемой консультации;</li>
+                <li data-policy-key="dataOther">сведения, которые пользователь добровольно укажет в заявке.</li>
             </ul>
-            <p>При посещении сайта его хостинг и поставщики подключаемых ресурсов также могут обрабатывать технические сведения, необходимые для загрузки страниц и защиты сервисов, например IP-адрес, тип браузера и запрошенный ресурс.</p>
-            <p>Пожалуйста, не указывайте в форме пароли, платёжные реквизиты и специальные категории персональных данных.</p>
+            <p data-policy-key="technicalData">При посещении сайта его хостинг и поставщики подключаемых ресурсов также могут обрабатывать технические сведения, необходимые для загрузки страниц и защиты сервисов, например IP-адрес, тип браузера и запрошенный ресурс.</p>
+            <p data-policy-key="sensitiveData">Пожалуйста, не указывайте в форме пароли, платёжные реквизиты и специальные категории персональных данных.</p>
 
-            <h2>3. Цели и основания обработки</h2>
-            <p>Данные из форм используются, чтобы ответить на обращение, связаться с пользователем, уточнить задачу, подготовить консультацию или выполнить заказ. Основанием для обработки данных, отправляемых через форму, является согласие пользователя, выраженное установкой обязательного флажка перед отправкой. Если обращение приводит к заключению договора, данные также могут обрабатываться в объёме, необходимом для его заключения и исполнения.</p>
-            <p>Данные из формы не используются для рекламных рассылок без отдельного согласия.</p>
+            <h2 data-policy-key="section3">3. Цели и основания обработки</h2>
+            <p data-policy-key="purpose">Данные из форм используются, чтобы ответить на обращение, связаться с пользователем, уточнить задачу, подготовить консультацию или выполнить заказ. Основанием для обработки данных, отправляемых через форму, является согласие пользователя, выраженное установкой обязательного флажка перед отправкой. Если обращение приводит к заключению договора, данные также могут обрабатываться в объёме, необходимом для его заключения и исполнения.</p>
+            <p data-policy-key="marketing">Данные из формы не используются для рекламных рассылок без отдельного согласия.</p>
 
-            <h2>4. Способы обработки</h2>
-            <p>Данные обрабатываются с использованием средств автоматизации и, при необходимости, без их использования. Оператор может собирать, записывать, систематизировать, хранить, использовать данные для ответа на обращение, передавать их указанным ниже поставщикам сервисов и удалять после достижения целей обработки. Автоматизированное принятие решений, порождающих юридические последствия для пользователя, на сайте не осуществляется.</p>
+            <h2 data-policy-key="section4">4. Способы обработки</h2>
+            <p data-policy-key="processing">Данные обрабатываются с использованием средств автоматизации и, при необходимости, без их использования. Оператор может собирать, записывать, систематизировать, хранить, использовать данные для ответа на обращение, передавать их указанным ниже поставщикам сервисов и удалять после достижения целей обработки. Автоматизированное принятие решений, порождающих юридические последствия для пользователя, на сайте не осуществляется.</p>
 
-            <h2>5. Передача данных поставщикам сервисов</h2>
-            <p>Для доставки заявок формы сайта отправляют введённые пользователем сведения через сервис FormToMail (API api.formtomail.ru/send) на контактную электронную почту оператора. Поэтому сведения заявки обрабатываются FormToMail и почтовым сервисом, используемым для получения писем. Эти сервисы обрабатывают технические данные в соответствии со своими условиями и документами о конфиденциальности.</p>
-            <p>Сайт также загружает шрифт Google Fonts и библиотеку иконок с CDN Cloudflare. При загрузке этих ресурсов соответствующие поставщики могут получать технические сведения о запросе пользователя в соответствии со своими правилами. Оператор не продаёт персональные данные.</p>
+            <h2 data-policy-key="section5">5. Передача данных поставщикам сервисов</h2>
+            <p data-policy-key="formProvider">Для доставки заявок формы сайта отправляют введённые пользователем сведения через сервис FormToMail (API api.formtomail.ru/send) на контактную электронную почту оператора. Поэтому сведения заявки обрабатываются FormToMail и почтовым сервисом, используемым для получения писем. Эти сервисы обрабатывают технические данные в соответствии со своими условиями и документами о конфиденциальности.</p>
+            <p data-policy-key="otherProviders">Сайт также загружает шрифт Google Fonts и библиотеку иконок с CDN Cloudflare. При загрузке этих ресурсов соответствующие поставщики могут получать технические сведения о запросе пользователя в соответствии со своими правилами. Оператор не продаёт персональные данные.</p>
 
-            <h2>6. Сроки хранения</h2>
-            <p>Оператор хранит данные обращения не дольше, чем это необходимо для ответа на него и выполнения связанных с обращением обязательств. Если возникает договор или обязанность хранения документов по закону, данные хранятся в течение сроков, предусмотренных применимым законодательством. После достижения целей обработки данные удаляются или обезличиваются, если их дальнейшее хранение не требуется по закону. Сроки хранения данных у FormToMail и почтового сервиса определяются правилами соответствующих поставщиков.</p>
+            <h2 data-policy-key="section6">6. Сроки хранения</h2>
+            <p data-policy-key="retention">Оператор хранит данные обращения не дольше, чем это необходимо для ответа на него и выполнения связанных с обращением обязательств. Если возникает договор или обязанность хранения документов по закону, данные хранятся в течение сроков, предусмотренных применимым законодательством. После достижения целей обработки данные удаляются или обезличиваются, если их дальнейшее хранение не требуется по закону. Сроки хранения данных у FormToMail и почтового сервиса определяются правилами соответствующих поставщиков.</p>
 
-            <h2>7. Права пользователя и отзыв согласия</h2>
-            <p>Пользователь может обратиться к оператору, чтобы запросить сведения об обработке своих данных, уточнить или исправить их, потребовать прекращения обработки или удаления в случаях, предусмотренных законом, а также отозвать согласие. Для этого напишите на <a href="mailto:at.art7100@gmail.com">at.art7100@gmail.com</a> с темой «Персональные данные» либо позвоните по номеру <a href="tel:+79801482357">+7 (980) 148-23-57</a>.</p>
-            <p>Отзыв согласия не влияет на законность обработки, которая осуществлялась до его получения, и не отменяет обработку, для которой есть иное законное основание.</p>
+            <h2 data-policy-key="section7">7. Права пользователя и отзыв согласия</h2>
+            <p data-policy-key="rights">Пользователь может обратиться к оператору, чтобы запросить сведения об обработке своих данных, уточнить или исправить их, потребовать прекращения обработки или удаления в случаях, предусмотренных законом, а также отозвать согласие. Для этого напишите на <a href="mailto:at.art7100@gmail.com">at.art7100@gmail.com</a> с темой «Персональные данные» либо позвоните по номеру <a href="tel:+79801482357">+7 (980) 148-23-57</a>.</p>
+            <p data-policy-key="withdrawal">Отзыв согласия не влияет на законность обработки, которая осуществлялась до его получения, и не отменяет обработку, для которой есть иное законное основание.</p>
 
-            <h2>8. Защита данных</h2>
-            <p>Оператор принимает разумные организационные и технические меры для защиты полученных данных от неправомерного доступа, изменения, раскрытия или уничтожения. Доступ к заявкам предоставляется только в объёме, необходимом для обработки обращений.</p>
+            <h2 data-policy-key="section8">8. Защита данных</h2>
+            <p data-policy-key="security">Оператор принимает разумные организационные и технические меры для защиты полученных данных от неправомерного доступа, изменения, раскрытия или уничтожения. Доступ к заявкам предоставляется только в объёме, необходимом для обработки обращений.</p>
 
-            <h2>9. Изменения политики</h2>
-            <p>Оператор может обновлять эту политику при изменении сайта, способов обработки данных или требований законодательства. Актуальная версия всегда размещается на этой странице.</p>
+            <h2 data-policy-key="section9">9. Изменения политики</h2>
+            <p data-policy-key="changes">Оператор может обновлять эту политику при изменении сайта, способов обработки данных или требований законодательства. Актуальная версия всегда размещается на этой странице.</p>
         </article>
     </main>
 
     <footer class="policy-footer">
-        © 2026 Артур Атаров · <a href="/" class="policy-back">Главная страница</a>
+        © 2026 Артур Атаров · <a href="index.html?lang=ru" class="policy-back policy-home-link" data-policy-key="home">Главная страница</a>
     </footer>
+
+    <script>
+        const policyTranslations = {
+            ru: {
+                documentTitle: 'Политика конфиденциальности — Артур Атаров',
+                metaDescription: 'Политика обработки и защиты персональных данных на сайте Артура Атарова.',
+                languageLabel: 'Язык',
+                back: '← Вернуться на сайт',
+                eyebrow: 'Документы сайта',
+                heading: 'Политика конфиденциальности',
+                updated: 'Последнее обновление: 10 октября 2026 года',
+                intro: 'Настоящая политика описывает, какие персональные данные обрабатываются при использовании сайта <a href="https://atarovart.com/">atarovart.com</a>, для чего они используются и как пользователь может обратиться по вопросам их обработки.',
+                section1: '1. Оператор персональных данных',
+                operator: 'Оператор: Атаров Артур Резванович, ИНН 540350016782.',
+                contact: 'По вопросам обработки персональных данных можно связаться по телефону <a href="tel:+79801482357">+7 (980) 148-23-57</a> или электронной почте <a href="mailto:at.art7100@gmail.com">at.art7100@gmail.com</a>.',
+                section2: '2. Какие данные обрабатываются',
+                dataIntro: 'Если пользователь отправляет форму на сайте, оператор может получить и обработать:',
+                dataName: 'имя;',
+                dataPhone: 'номер телефона;',
+                dataMessage: 'текст сообщения о проблеме, выбранной услуге или желаемой консультации;',
+                dataOther: 'сведения, которые пользователь добровольно укажет в заявке.',
+                technicalData: 'При посещении сайта его хостинг и поставщики подключаемых ресурсов также могут обрабатывать технические сведения, необходимые для загрузки страниц и защиты сервисов, например IP-адрес, тип браузера и запрошенный ресурс.',
+                sensitiveData: 'Пожалуйста, не указывайте в форме пароли, платёжные реквизиты и специальные категории персональных данных.',
+                section3: '3. Цели и основания обработки',
+                purpose: 'Данные из форм используются, чтобы ответить на обращение, связаться с пользователем, уточнить задачу, подготовить консультацию или выполнить заказ. Основанием для обработки данных, отправляемых через форму, является согласие пользователя, выраженное установкой обязательного флажка перед отправкой. Если обращение приводит к заключению договора, данные также могут обрабатываться в объёме, необходимом для его заключения и исполнения.',
+                marketing: 'Данные из формы не используются для рекламных рассылок без отдельного согласия.',
+                section4: '4. Способы обработки',
+                processing: 'Данные обрабатываются с использованием средств автоматизации и, при необходимости, без их использования. Оператор может собирать, записывать, систематизировать, хранить, использовать данные для ответа на обращение, передавать их указанным ниже поставщикам сервисов и удалять после достижения целей обработки. Автоматизированное принятие решений, порождающих юридические последствия для пользователя, на сайте не осуществляется.',
+                section5: '5. Передача данных поставщикам сервисов',
+                formProvider: 'Для доставки заявок формы сайта отправляют введённые пользователем сведения через сервис FormToMail (API api.formtomail.ru/send) на контактную электронную почту оператора. Поэтому сведения заявки обрабатываются FormToMail и почтовым сервисом, используемым для получения писем. Эти сервисы обрабатывают технические данные в соответствии со своими условиями и документами о конфиденциальности.',
+                otherProviders: 'Сайт также загружает шрифт Google Fonts и библиотеку иконок с CDN Cloudflare. При загрузке этих ресурсов соответствующие поставщики могут получать технические сведения о запросе пользователя в соответствии со своими правилами. Оператор не продаёт персональные данные.',
+                section6: '6. Сроки хранения',
+                retention: 'Оператор хранит данные обращения не дольше, чем это необходимо для ответа на него и выполнения связанных с обращением обязательств. Если возникает договор или обязанность хранения документов по закону, данные хранятся в течение сроков, предусмотренных применимым законодательством. После достижения целей обработки данные удаляются или обезличиваются, если их дальнейшее хранение не требуется по закону. Сроки хранения данных у FormToMail и почтового сервиса определяются правилами соответствующих поставщиков.',
+                section7: '7. Права пользователя и отзыв согласия',
+                rights: 'Пользователь может обратиться к оператору, чтобы запросить сведения об обработке своих данных, уточнить или исправить их, потребовать прекращения обработки или удаления в случаях, предусмотренных законом, а также отозвать согласие. Для этого напишите на <a href="mailto:at.art7100@gmail.com">at.art7100@gmail.com</a> с темой «Персональные данные» либо позвоните по номеру <a href="tel:+79801482357">+7 (980) 148-23-57</a>.',
+                withdrawal: 'Отзыв согласия не влияет на законность обработки, которая осуществлялась до его получения, и не отменяет обработку, для которой есть иное законное основание.',
+                section8: '8. Защита данных',
+                security: 'Оператор принимает разумные организационные и технические меры для защиты полученных данных от неправомерного доступа, изменения, раскрытия или уничтожения. Доступ к заявкам предоставляется только в объёме, необходимом для обработки обращений.',
+                section9: '9. Изменения политики',
+                changes: 'Оператор может обновлять эту политику при изменении сайта, способов обработки данных или требований законодательства. Актуальная версия всегда размещается на этой странице.',
+                home: 'Главная страница'
+            },
+            en: {
+                documentTitle: 'Privacy Policy — Artur Atarov',
+                metaDescription: 'How personal data is processed and protected on Artur Atarov’s website.',
+                languageLabel: 'Language',
+                back: '← Back to website',
+                eyebrow: 'Website documents',
+                heading: 'Privacy Policy',
+                updated: 'Last updated: October 10, 2026',
+                intro: 'This policy explains what personal data is processed when you use <a href="https://atarovart.com/">atarovart.com</a>, how it is used, and how you can contact the operator with questions about its processing.',
+                section1: '1. Personal Data Operator',
+                operator: 'Operator: Artur Rezvanovich Atarov, Russian tax identification number (INN) 540350016782.',
+                contact: 'For questions about personal data processing, contact the operator by phone at <a href="tel:+79801482357">+7 (980) 148-23-57</a> or by email at <a href="mailto:at.art7100@gmail.com">at.art7100@gmail.com</a>.',
+                section2: '2. Data Processed',
+                dataIntro: 'If you submit a form on the website, the operator may receive and process:',
+                dataName: 'your name;',
+                dataPhone: 'your phone number;',
+                dataMessage: 'the message describing your issue, selected service, or requested consultation;',
+                dataOther: 'any other information you choose to provide in your request.',
+                technicalData: 'When you visit the website, its hosting provider and providers of embedded resources may also process technical information needed to load pages and protect services, such as your IP address, browser type, and requested resource.',
+                sensitiveData: 'Please do not enter passwords, payment details, or special categories of personal data in the form.',
+                section3: '3. Purposes and Legal Bases',
+                purpose: 'Form data is used to respond to your inquiry, contact you, clarify your needs, prepare a consultation, or fulfil an order. The legal basis for processing information submitted through a form is your consent, given by selecting the required checkbox before submission. If your inquiry leads to a contract, data may also be processed to the extent necessary to enter into and perform that contract.',
+                marketing: 'Form data is not used for marketing communications without separate consent.',
+                section4: '4. Processing Methods',
+                processing: 'Data is processed using automated tools and, where necessary, without them. The operator may collect, record, organize, store, and use data to respond to an inquiry, disclose it to the service providers listed below, and delete it once the purposes of processing have been met. The website does not make automated decisions that produce legal effects for users.',
+                section5: '5. Disclosure to Service Providers',
+                formProvider: 'To deliver requests, website forms send the information you enter through FormToMail (API api.formtomail.ru/send) to the operator’s contact email address. FormToMail and the email provider used to receive messages therefore process request information. These services process technical data under their own terms and privacy documents.',
+                otherProviders: 'The website also loads the Google Fonts typeface and an icon library from the Cloudflare CDN. When these resources are loaded, their providers may receive technical information about your request under their respective policies. The operator does not sell personal data.',
+                section6: '6. Data Retention',
+                retention: 'The operator keeps inquiry data only as long as needed to respond and fulfil obligations related to the inquiry. If a contract is formed or the law requires records to be retained, data is kept for the periods required by applicable law. Once the purposes of processing have been met, data is deleted or anonymized unless further retention is legally required. FormToMail and the email provider determine their own retention periods under their respective policies.',
+                section7: '7. Your Rights and Withdrawal of Consent',
+                rights: 'You may contact the operator to request information about the processing of your data, have it corrected, request that processing stop or that data be deleted where permitted by law, or withdraw your consent. To do so, email <a href="mailto:at.art7100@gmail.com">at.art7100@gmail.com</a> with the subject “Personal data” or call <a href="tel:+79801482357">+7 (980) 148-23-57</a>.',
+                withdrawal: 'Withdrawing consent does not affect the lawfulness of processing carried out before the withdrawal, or processing that has another legal basis.',
+                section8: '8. Data Security',
+                security: 'The operator takes reasonable organizational and technical measures to protect received data from unauthorized access, alteration, disclosure, or destruction. Access to requests is limited to what is necessary to handle them.',
+                section9: '9. Changes to This Policy',
+                changes: 'The operator may update this policy if the website, data-processing methods, or legal requirements change. The current version is always available on this page.',
+                home: 'Home page'
+            },
+            sr: {
+                documentTitle: 'Politika privatnosti — Artur Atarov',
+                metaDescription: 'Način obrade i zaštite ličnih podataka na sajtu Artura Atarova.',
+                languageLabel: 'Jezik',
+                back: '← Nazad na sajt',
+                eyebrow: 'Dokumenti sajta',
+                heading: 'Politika privatnosti',
+                updated: 'Poslednje ažuriranje: 10. oktobar 2026.',
+                intro: 'Ova politika objašnjava koji se lični podaci obrađuju prilikom korišćenja sajta <a href="https://atarovart.com/">atarovart.com</a>, u koje svrhe se koriste i kako korisnik može kontaktirati rukovaoca povodom njihove obrade.',
+                section1: '1. Rukovalac ličnim podacima',
+                operator: 'Rukovalac: Artur Rezvanovič Atarov, ruski poreski identifikacioni broj (INN) 540350016782.',
+                contact: 'Za pitanja o obradi ličnih podataka možete kontaktirati rukovaoca telefonom na <a href="tel:+79801482357">+7 (980) 148-23-57</a> ili imejlom na <a href="mailto:at.art7100@gmail.com">at.art7100@gmail.com</a>.',
+                section2: '2. Podaci koji se obrađuju',
+                dataIntro: 'Ako korisnik pošalje obrazac na sajtu, rukovalac može da primi i obradi:',
+                dataName: 'ime;',
+                dataPhone: 'broj telefona;',
+                dataMessage: 'tekst poruke o problemu, izabranoj usluzi ili željenoj konsultaciji;',
+                dataOther: 'podatke koje korisnik dobrovoljno navede u zahtevu.',
+                technicalData: 'Prilikom posete sajtu, njegov hosting i dobavljači povezanih resursa mogu obrađivati i tehničke podatke potrebne za učitavanje stranica i zaštitu usluga, kao što su IP adresa, tip pregledača i zatraženi resurs.',
+                sensitiveData: 'Molimo vas da u obrazac ne unosite lozinke, podatke o plaćanju niti posebne kategorije ličnih podataka.',
+                section3: '3. Svrhe i pravni osnovi obrade',
+                purpose: 'Podaci iz obrazaca koriste se za odgovor na upit, kontaktiranje korisnika, razjašnjenje zadatka, pripremu konsultacije ili izvršenje narudžbine. Pravni osnov za obradu podataka poslatih putem obrasca jeste saglasnost korisnika, data označavanjem obaveznog polja pre slanja. Ako upit dovede do zaključenja ugovora, podaci se mogu obrađivati i u meri potrebnoj za njegovo zaključenje i izvršenje.',
+                marketing: 'Podaci iz obrasca ne koriste se za marketinške poruke bez posebne saglasnosti.',
+                section4: '4. Načini obrade',
+                processing: 'Podaci se obrađuju automatizovanim sredstvima i, po potrebi, bez njihove upotrebe. Rukovalac može prikupljati, beležiti, organizovati, čuvati i koristiti podatke radi odgovora na upit, proslediti ih dole navedenim pružaocima usluga i obrisati ih nakon ostvarenja svrha obrade. Sajt ne donosi automatizovane odluke koje proizvode pravne posledice po korisnika.',
+                section5: '5. Prenos podataka pružaocima usluga',
+                formProvider: 'Radi dostave zahteva, obrasci na sajtu šalju podatke koje korisnik unese putem servisa FormToMail (API api.formtomail.ru/send) na kontakt imejl adresu rukovaoca. Zato podatke iz zahteva obrađuju FormToMail i imejl servis koji prima poruke. Ovi servisi obrađuju tehničke podatke u skladu sa svojim uslovima i dokumentima o privatnosti.',
+                otherProviders: 'Sajt učitava i font Google Fonts i biblioteku ikonica sa CDN-a Cloudflare. Prilikom učitavanja tih resursa njihovi pružaoci mogu primati tehničke podatke o zahtevu korisnika u skladu sa svojim pravilima. Rukovalac ne prodaje lične podatke.',
+                section6: '6. Rokovi čuvanja',
+                retention: 'Rukovalac čuva podatke iz upita samo onoliko dugo koliko je potrebno da odgovori i ispuni obaveze povezane sa upitom. Ako se zaključi ugovor ili zakon nalaže čuvanje dokumentacije, podaci se čuvaju u rokovima propisanim važećim zakonom. Po ostvarenju svrha obrade podaci se brišu ili anonimizuju, osim ako je njihovo dalje čuvanje zakonski obavezno. Rokove čuvanja kod FormToMail-a i imejl servisa određuju pravila tih pružalaca usluga.',
+                section7: '7. Prava korisnika i povlačenje saglasnosti',
+                rights: 'Korisnik može kontaktirati rukovaoca i zatražiti informacije o obradi svojih podataka, njihovu ispravku, prekid obrade ili brisanje u slučajevima predviđenim zakonom, kao i povući saglasnost. U tu svrhu pošaljite imejl na <a href="mailto:at.art7100@gmail.com">at.art7100@gmail.com</a> sa naslovom „Lični podaci” ili pozovite <a href="tel:+79801482357">+7 (980) 148-23-57</a>.',
+                withdrawal: 'Povlačenje saglasnosti ne utiče na zakonitost obrade koja je sprovedena pre povlačenja, niti na obradu koja ima drugi pravni osnov.',
+                section8: '8. Zaštita podataka',
+                security: 'Rukovalac preduzima razumne organizacione i tehničke mere radi zaštite primljenih podataka od neovlašćenog pristupa, izmene, otkrivanja ili uništenja. Pristup zahtevima ograničen je na ono što je potrebno za njihovu obradu.',
+                section9: '9. Izmene politike',
+                changes: 'Rukovalac može ažurirati ovu politiku ako se promene sajt, načini obrade podataka ili zakonski zahtevi. Važeća verzija je uvek dostupna na ovoj stranici.',
+                home: 'Početna stranica'
+            },
+            kk: {
+                documentTitle: 'Құпиялылық саясаты — Артур Атаров',
+                metaDescription: 'Артур Атаров сайтындағы жеке деректерді өңдеу және қорғау саясаты.',
+                languageLabel: 'Тіл',
+                back: '← Сайтқа қайту',
+                eyebrow: 'Сайт құжаттары',
+                heading: 'Құпиялылық саясаты',
+                updated: 'Соңғы жаңарту: 2026 жылғы 10 қазан',
+                intro: 'Бұл саясат <a href="https://atarovart.com/">atarovart.com</a> сайтын пайдалану кезінде қандай жеке деректер өңделетінін, олардың не үшін қолданылатынын және деректерді өңдеу мәселелері бойынша операторға қалай жүгінуге болатынын түсіндіреді.',
+                section1: '1. Жеке деректер операторы',
+                operator: 'Оператор: Артур Резванович Атаров, Ресейдің салық төлеушінің сәйкестендіру нөмірі (ИНН) 540350016782.',
+                contact: 'Жеке деректерді өңдеу бойынша сұрақтар болса, операторға <a href="tel:+79801482357">+7 (980) 148-23-57</a> телефоны немесе <a href="mailto:at.art7100@gmail.com">at.art7100@gmail.com</a> электрондық поштасы арқылы хабарласыңыз.',
+                section2: '2. Өңделетін деректер',
+                dataIntro: 'Пайдаланушы сайттағы форманы жіберсе, оператор мына деректерді алуы және өңдеуі мүмкін:',
+                dataName: 'аты-жөні;',
+                dataPhone: 'телефон нөмірі;',
+                dataMessage: 'мәселе, таңдалған қызмет немесе сұралған кеңес туралы хабарлама мәтіні;',
+                dataOther: 'өтінімде пайдаланушы өз еркімен көрсеткен өзге мәліметтер.',
+                technicalData: 'Сайтқа кірген кезде хостинг провайдері мен қосылған ресурстардың жеткізушілері беттерді жүктеу және сервистерді қорғау үшін қажет техникалық мәліметтерді, мысалы IP-мекенжайды, браузер түрін және сұралған ресурсты өңдеуі мүмкін.',
+                sensitiveData: 'Формада құпиясөздерді, төлем деректерін және жеке деректердің арнайы санаттарын көрсетпеңіз.',
+                section3: '3. Өңдеу мақсаттары мен негіздері',
+                purpose: 'Формадан алынған деректер өтінімге жауап беру, пайдаланушымен байланысу, тапсырманы нақтылау, кеңес дайындау немесе тапсырысты орындау үшін пайдаланылады. Форма арқылы жіберілген деректерді өңдеудің негізі — жіберер алдында міндетті құсбелгіні қою арқылы берілетін пайдаланушының келісімі. Өтінім шарт жасасуға әкелсе, деректер сол шартты жасасу және орындау үшін қажетті көлемде де өңделуі мүмкін.',
+                marketing: 'Формадағы деректер бөлек келісімсіз жарнамалық хабарламалар жіберу үшін пайдаланылмайды.',
+                section4: '4. Өңдеу тәсілдері',
+                processing: 'Деректер автоматтандыру құралдарын пайдалану арқылы және қажет болған жағдайда оларсыз өңделеді. Оператор деректерді жинауы, жазуы, жүйелеуі, сақтауы, өтінімге жауап беру үшін пайдалануы, төменде көрсетілген қызмет жеткізушілеріне беруі және өңдеу мақсаттарына жеткеннен кейін жоюы мүмкін. Сайт пайдаланушы үшін құқықтық салдарға әкелетін автоматтандырылған шешімдер қабылдамайды.',
+                section5: '5. Деректерді қызмет жеткізушілеріне беру',
+                formProvider: 'Өтінімдерді жеткізу үшін сайт формалары пайдаланушы енгізген мәліметтерді FormToMail сервисі (API api.formtomail.ru/send) арқылы оператордың байланыс электрондық поштасына жібереді. Сондықтан өтінім мәліметтерін FormToMail және хаттарды қабылдау үшін пайдаланылатын пошта сервисі өңдейді. Бұл сервистер техникалық деректерді өз шарттары мен құпиялылық құжаттарына сәйкес өңдейді.',
+                otherProviders: 'Сайт Google Fonts қарпін және Cloudflare CDN жүйесіндегі белгішелер кітапханасын да жүктейді. Бұл ресурстар жүктелгенде олардың жеткізушілері өз ережелеріне сәйкес пайдаланушы сұрауы туралы техникалық мәліметтерді алуы мүмкін. Оператор жеке деректерді сатпайды.',
+                section6: '6. Сақтау мерзімдері',
+                retention: 'Оператор өтінім деректерін оған жауап беру және өтінімге байланысты міндеттемелерді орындау үшін қажет мерзімнен артық сақтамайды. Шарт жасалса немесе заң құжаттарды сақтауды талап етсе, деректер қолданыстағы заңнамада белгіленген мерзімдер бойы сақталады. Өңдеу мақсаттарына жеткен соң, заң бойынша сақтау қажет болмаса, деректер жойылады немесе иесіздендіріледі. FormToMail және пошта сервисіндегі сақтау мерзімдерін тиісті жеткізушілердің ережелері белгілейді.',
+                section7: '7. Пайдаланушы құқықтары және келісімді қайтарып алу',
+                rights: 'Пайдаланушы операторға хабарласып, өз деректерінің өңделуі туралы ақпарат сұрай алады, оларды нақтылауды не түзетуді, заңда көзделген жағдайларда өңдеуді тоқтатуды немесе жоюды талап ете алады, сондай-ақ келісімін қайтарып ала алады. Ол үшін <a href="mailto:at.art7100@gmail.com">at.art7100@gmail.com</a> мекенжайына тақырып ретінде «Жеке деректер» деп жазып хат жіберіңіз немесе <a href="tel:+79801482357">+7 (980) 148-23-57</a> нөміріне қоңырау шалыңыз.',
+                withdrawal: 'Келісімді қайтарып алу оған дейін жүргізілген өңдеудің заңдылығына әсер етпейді және басқа заңды негізі бар өңдеуді тоқтатпайды.',
+                section8: '8. Деректерді қорғау',
+                security: 'Оператор алынған деректерді заңсыз қол жеткізуден, өзгертуден, жария етуден немесе жоюдан қорғау үшін орынды ұйымдастырушылық және техникалық шаралар қолданады. Өтінімдерге қол жеткізу өтінімдерді өңдеуге қажетті көлеммен шектеледі.',
+                section9: '9. Саясатқа енгізілетін өзгерістер',
+                changes: 'Сайт, деректерді өңдеу тәсілдері немесе заң талаптары өзгерген жағдайда оператор осы саясатты жаңарта алады. Қолданыстағы нұсқа әрдайым осы бетте жарияланады.',
+                home: 'Басты бет'
+            }
+        };
+
+        function applyPolicyLanguage(lang, updateUrl) {
+            const dict = policyTranslations[lang];
+            if (!dict) return;
+
+            document.documentElement.lang = lang;
+            document.title = dict.documentTitle;
+            document.querySelector('meta[name="description"]').setAttribute('content', dict.metaDescription);
+            document.querySelector('.policy-language').setAttribute('aria-label', dict.languageLabel);
+            document.querySelectorAll('[data-policy-key]').forEach(element => {
+                element.innerHTML = dict[element.dataset.policyKey];
+            });
+            document.querySelectorAll('[data-policy-lang]').forEach(button => {
+                button.setAttribute('aria-pressed', String(button.dataset.policyLang === lang));
+            });
+            document.querySelectorAll('.policy-home-link').forEach(link => {
+                link.href = `index.html?lang=${encodeURIComponent(lang)}`;
+            });
+
+            if (updateUrl) {
+                window.history.replaceState(null, '', `${window.location.pathname}?lang=${encodeURIComponent(lang)}`);
+            }
+        }
+
+        document.querySelectorAll('[data-policy-lang]').forEach(button => {
+            button.addEventListener('click', () => applyPolicyLanguage(button.dataset.policyLang, true));
+        });
+
+        const requestedLanguage = new URLSearchParams(window.location.search).get('lang');
+        applyPolicyLanguage(policyTranslations[requestedLanguage] ? requestedLanguage : 'ru', false);
+    </script>
 </body>
 </html>
