@@ -415,19 +415,23 @@
             }
 
             .site-header #mobile-menu .mobile-lang-menu {
-                position: absolute;
-                top: calc(100% + 0.5rem);
-                left: 50%;
-                right: auto;
-                width: min(78vw, 18rem);
-                max-width: 18rem;
-                margin: 0;
-                transform: translate(-50%, -8px);
+                position: static;
+                width: 100%;
+                max-width: none;
+                margin-top: 0.5rem;
+                transform: none;
                 z-index: 50;
+                overflow-x: hidden;
+                overflow-y: auto;
+                overscroll-behavior: contain;
+                -webkit-overflow-scrolling: touch;
+                touch-action: pan-y;
+                scrollbar-width: thin;
             }
 
             .site-header #mobile-menu .mobile-lang-menu.is-open {
-                transform: translate(-50%, 0);
+                max-height: 11rem;
+                transform: none;
             }
 
             .site-header #mobile-menu .lang-menu-trigger {
@@ -477,7 +481,7 @@
         }
 
         .mobile-menu.is-open {
-            max-height: 31.625rem;
+            max-height: calc(100vh - 64px);
             opacity: 1;
             transform: translateY(0);
             pointer-events: auto;
